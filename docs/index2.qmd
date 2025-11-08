@@ -1,0 +1,1930 @@
+---
+title: "Violencia de Genero y hospitalizacion de alto riesgo obstetrico. Chile 2019-2023"
+lang: es
+author:
+  - name: "Camila Sofía Faundes Quemada"
+    email: csfaundes@miuandes.cl
+    orcid: "0000-0000-0000-0000"
+  - name: "Almendra Belén Lara Troncoso"
+    email: ablara@miuandes.cl
+    orcid: "0000-0000-0000-0000"
+  - name: "⁠Rocío Belén Lillo Gutierrez"
+    email: rblillo@miuandes.cl
+    orcid: "0000-0000-0000-0000"
+  - name: "Sabine Leonor Olbertz Maturana"
+    email: slorbertz@miuandes.cl
+    orcid: "0000-0000-0000-0000"
+  - name: "Sylene Thiare González Muñoz"
+    email: stgonzalez@miuandes.cl
+    orcid: "0000-0000-0000-0000"  
+  - name: "Amaru Simón Agüero Jiménez"
+    email: amaruaguero2004@ug.uchile.cl
+    orcid: "0000-0001-7336-1833"
+format:
+  html:
+    smooth-scroll: true
+    toc: true
+    toc-depth: 6
+    toc-location: right
+    number-sections: true
+    number-depth: 6
+    code-fold: true
+    bibliography: ref.bib
+    csl: apa.csl
+    fig-cap-location: bottom
+#    css: styles.css
+execute:
+  python: true
+  warning: false
+  message: false
+  fig-width: 8
+  fig-height: 6
+---
+
+# Introducción
+
+## Planteamiento del problema
+
+La violencia de género contra mujeres y niñas es un problema global generalizado con graves consecuencias. Las formas comunes incluyen violencia de pareja, violencia y acoso sexual, matrimonio infantil, mutilación/ablación genital femenina, violencia en línea/digital y trata de personas [@who2021violence]. El embarazo es un período de mayor vulnerabilidad, ya que las mujeres enfrentan un mayor riesgo de violencia por parte de sus parejas íntimas o miembros de la familia [@james2013risk]. Esto puede tomar la forma de abuso físico, sexual, emocional o económico, con graves consecuencias para la salud y el bienestar tanto de la madre como del feto [@campbell2002health].
+
+Las investigaciones indican que la violencia de género contra mujeres y niñas es un problema mundial generalizado. Aproximadamente un tercio de las mujeres ha experimentado violencia física y/o sexual por parte de una pareja íntima o de otra persona a lo largo de su vida, y casi una cuarta parte de las adolescentes de entre 15 y 19 años han experimentado este tipo de violencia por parte de una pareja íntima [@who2021violence]. Una encuesta reciente en Chile encontró que seis de cada diez mujeres mayores de 18 años han experimentado acoso callejero, y el 11,6% de las mujeres ha sufrido abuso sexual, en comparación con el 7% de los hombres [@minmujeryeg2020encuesta].
+
+## Violencia de género durante el embarazo
+
+Los estudios han demostrado consistentemente que la violencia contra las mujeres embarazadas es un problema global prevalente. Las estimaciones sugieren que aproximadamente una de cada cuatro mujeres embarazadas experimenta algún tipo de violencia de pareja [@devries2010intimate]. La prevalencia de la violencia contra las mujeres embarazadas oscila entre el 3,9% y el 8,7% en los países de ingresos altos y hasta el 28% en los países de ingresos bajos y medios [@han2014maternal]. 
+
+En Canadá, hasta el 11% de las mujeres que habían sido víctimas de violencia física o sexual habían experimentado al menos un episodio violento durante el embarazo [@statistics2009family]. De manera similar, una encuesta europea encontró que el 20% de las mujeres víctimas de violencia de pareja actual y el 42% de las víctimas de violencia de pareja anterior experimentaron violencia física o sexual durante el embarazo [@fra2014violence]. En España, el número de mujeres víctimas de violencia de género aumentó un 12,1% en 2023, hasta alcanzar los 36.582 casos [@ine2024violencia]. A nivel mundial, se estima que la prevalencia de violencia física durante el embarazo ronda el 9,2%, observándose las tasas más altas en Oceanía y África, seguidas de América del Sur. En Perú, se estimó que la prevalencia de violencia física en mujeres embarazadas era del 9,8% en 2019 [@barzola2020violencia].
+
+## Factores de riesgo y consecuencias
+
+Se ha identificado que ciertos factores colocan a las mujeres embarazadas en mayor riesgo de sufrir violencia, incluidos antecedentes de violencia de pareja, bajo nivel socioeconómico, edad temprana, embarazo no deseado, abuso de sustancias y problemas de salud mental [@alhusen2015intimate]. La teoría feminista postula que la violencia contra las mujeres surge de la desigualdad de género y el objetivo de mantener el dominio masculino, mientras que el modelo ecológico sugiere que la violencia surge de una interacción compleja de influencias individuales, relacionales, comunitarias y sociales [@heise1998violence]. 
+
+Abordar el tema de la violencia de género en la población gestante requiere de un enfoque multifacético que tenga en cuenta los diversos factores de riesgo y causas subyacentes. Las intervenciones deben centrarse en la prevención primaria, como promover la igualdad de género y desafiar las normas sociales que toleran la violencia, así como en la prevención secundaria, como brindar apoyo y servicios a los sobrevivientes de la violencia [@garcia2015global].
+
+## Alto riesgo obstétrico y violencia de género
+
+### Síndrome hipertensivo del embarazo
+El síndrome hipertensivo del embarazo (SHE) constituye un espectro de trastornos que incluye hipertensión gestacional, preeclampsia (PE), eclampsia y síndrome HELLP [@acog2020hypertension]. La PE afecta al 2-8% de embarazos mundialmente y es responsable de 10-15% de muertes maternas [@who2011recommendations]. Los factores de riesgo incluyen primiparidad, edad materna extrema (< 20 o > 35 años), obesidad, diabetes preexistente e historia familiar [@bartsch2016risk]. La violencia de género se asocia con mayor riesgo de PE, posiblemente mediado por estrés crónico que altera el eje hipotálamo-hipofisario-adrenal y la respuesta inflamatoria sistémica [@sanchez2019intimate].
+
+### Diabetes gestacional
+La diabetes mellitus gestacional (DMG) afecta al 1-14% de embarazos según población y criterios diagnósticos [@zhu2016prevalence]. Los factores de riesgo principales incluyen obesidad pregestacional ($\text{IMC} \geq 30$ kg/m²), edad materna avanzada, historia familiar de diabetes tipo 2 y antecedente de DMG [@solomon1997prospective]. La relación entre violencia de género y DMG es compleja: el estrés psicosocial puede alterar el metabolismo glucídico mediante elevación crónica de cortisol, mientras que la depresión asociada puede llevar a conductas alimentarias inadecuadas [@mason2016intimate].
+
+### Factores de riesgo y condicionantes de parto prematuro
+El parto prematuro (< 37 semanas) en Chile ha aumentado de 5% en 1992 a 7,2% en 2018, con mayores tasas en mujeres adolescentes y mayores de 35 años [@ovalle2012causas]. Los factores de riesgo incluyen patologías obstétricas (como PE y diabetes gestacional), infecciones genitourinarias, antecedentes de parto pretérmino y violencia de género, que incrementa el estrés fisiológico y la liberación de corticotropina [@goldenberg2008epidemiology]. La asociación entre violencia y parto prematuro se explica por mecanismos biológicos (aumento de citoquinas proinflamatorias) y psicosociales (limitado acceso a controles prenatales) [@hill2016systematic].
+
+### Hipotiroidismo materno
+El hipotiroidismo afecta al 2-3% de embarazadas y puede ser preexistente o desarrollarse durante la gestación [@stagnaro2011overt]. Su diagnóstico se basa en TSH elevada (> 2,5 mUI/L en primer trimestre o > 3,0 mUI/L en segundo/tercer trimestre) con o sin T4 libre disminuida [@alexander2017guidelines]. Las consecuencias incluyen aborto espontáneo (OR 2.3), PE (OR 1.7), desprendimiento placentario y alteraciones del neurodesarrollo fetal [@thompson2018subclinical]. La violencia de género puede afectar indirectamente el control del hipotiroidismo mediante menor adherencia al tratamiento y controles irregulares [@lukasse2016prevalence].
+
+### Colestasia intrahepática del embarazo
+La colestasia intrahepática del embarazo (CIE) tiene prevalencia variable según etnia: 0,2-2% en población caucásica y hasta 5% en población chilena con ascendencia mapuche [@ovadia2019intrahepatic]. Se caracteriza por prurito palmo-plantar y elevación de ácidos biliares séricos (> 10 μmol/L) [@williamson2014intrahepatic]. Las complicaciones incluyen parto prematuro (19-60%), meconio en líquido amniótico (27%) y muerte fetal intrauterina (1-3%) cuando ácidos biliares superan 40 μmol/L [@glantz2004intrahepatic]. Aunque no hay asociación directa documentada con violencia de género, el estrés psicosocial podría influir en la severidad sintomática [@kenyon2010pruritus].
+
+### Malformaciones congénitas
+Las malformaciones congénitas afectan al 2-3% de nacidos vivos, siendo las cardíacas (8 por 1000), del tubo neural (1 por 1000) y labio/paladar hendido (1 por 700) las más frecuentes [@dolk2010worldwide]. Los factores de riesgo incluyen edad materna avanzada, consanguinidad, exposición a teratógenos, deficiencia de ácido fólico y diabetes pregestacional [@feldkamp2017etiology]. La violencia durante el embarazo puede asociarse indirectamente con malformaciones mediante malnutrición materna, consumo de sustancias como mecanismo de afrontamiento y menor acceso a suplementación con ácido fólico [@alhusen2013effects].
+
+## Marco conceptual
+
+El modelo socioecológico propuesto por Heise [@heise1998violence] proporciona un marco integral para comprender la violencia de género durante el embarazo. Este modelo conceptualiza la violencia como resultado de la interacción entre factores en cuatro niveles:
+
+1. **Individual**: Historia de violencia, consumo de sustancias, salud mental
+2. **Relacional**: Dinámicas de poder en la pareja, aislamiento social
+3. **Comunitario**: Normas culturales, acceso a servicios de salud
+4. **Social**: Políticas públicas, desigualdad de género estructural
+
+La intersección entre violencia de género y alto riesgo obstétrico puede conceptualizarse mediante el modelo de alostasis y carga alostática [@mcewen1998stress]. La exposición crónica a violencia genera una activación sostenida de sistemas de respuesta al estrés, resultando en:
+
+$$\text{Carga alostática} = \sum_{i=1}^{n} \text{Biomarcador}_i \times \text{Duración exposición}_i$$
+
+Esta carga alostática elevada se traduce en mayor vulnerabilidad a patologías obstétricas mediante múltiples vías fisiopatológicas: disfunción endotelial (PE), resistencia insulínica (DMG), activación del eje hipotálamo-hipofisario-adrenal (parto prematuro) y alteraciones inmunológicas [@davis2019pregnancy].
+
+## Justificación del estudio
+
+Este estudio se justifica por varias razones fundamentales:
+
+1. **Magnitud del problema**: La alta prevalencia de violencia de género durante el embarazo (hasta 28% en algunos contextos) y su asociación con resultados obstétricos adversos constituye un problema de salud pública prioritario [@garcia2006prevalence].
+
+2. **Brecha de conocimiento**: Existe limitada información sobre la relación entre violencia de género y hospitalización en unidades de alto riesgo obstétrico a nivel comunal en Chile, particularmente con enfoque ecológico [@castro2003prevalence].
+
+3. **Implicancias para políticas públicas**: Los resultados permitirán identificar comunas con mayor vulnerabilidad y orientar la asignación de recursos para programas de prevención y atención [@jewkes2002preventing].
+
+4. **Enfoque de derechos**: El estudio contribuye al cumplimiento de compromisos internacionales de Chile en materia de eliminación de violencia contra la mujer y garantía del derecho a la salud [@un2015sdg].
+
+
+# Metodología
+
+## Diseño del Estudio
+
+Se realizó un estudio observacional descriptivo de tipo ecológico longitudinal [@morgenstern1995ecologic], analizando datos agregados a nivel comunal de gestantes ingresadas al programa de Alto Riesgo Obstétrico (ARO) en la Región Metropolitana de Chile durante el período 2017-2024. Este diseño permitió examinar las variaciones geográficas y temporales en las tasas de morbilidad obstétrica a través de datos poblacionales agregados [@susser1994logic].
+
+## Fuente de Datos
+
+Los datos fueron obtenidos del Registro Estadístico Mensual (REM) Serie A del Departamento de Estadísticas e Información de Salud (DEIS) del Ministerio de Salud de Chile [@minsal2023rem]. Se utilizaron los archivos SerieA correspondientes a los años 2017 hasta 2024, los cuales contienen información desagregada por comuna, tipo de prestación sanitaria y distribución mensual de las atenciones. Estos archivos se encontraban en formato de texto plano (TXT) o valores separados por coma (CSV), con codificación Latin-1 para el año 2024 y UTF-8 para los años previos.
+
+## Población de Estudio
+
+La población de estudio comprendió todas las gestantes ingresadas a control prenatal en establecimientos de salud de las 52 comunas de la Región Metropolitana durante el período analizado. Se identificaron dos subpoblaciones basadas en la presencia o ausencia de violencia de género.
+## Variables de Estudio
+
+Se analizaron 18 códigos de prestación del sistema REM [@minsal2023rem], que incluyeron cuatro códigos de ingreso prenatal general (Gestantes Ingresadas 01080008, Primigestas Ingresadas 01080010, Gestantes Ingresadas antes de las 14 Semanas 01080009, y Gestantes con Embarazo no Planificado 01090050) y 14 condiciones específicas de alto riesgo obstétrico. Estas condiciones específicas comprendieron patologías hipertensivas (Preeclampsia 01090040, Síndrome Hipertensivo del Embarazo 05810020, Hipertensión Crónica 05990002), condiciones metabólicas (Diabetes 01080018, Diabetes Gestacional 05990001, Hipotiroidismo 05990000), condiciones infecciosas (Sífilis 24090050, VIH 24090060), condiciones obstétricas (Cesárea Anterior 01080019, Factores de Riesgo y Condicionantes de Parto Prematuro 24100700, Retardo Crecimiento Intrauterino 01080017, Malformación Congénita 05810030) y una categoría general denominada Otras Patologías del Embarazo (24100800).
+
+La identificación geográfica se realizó mediante los códigos comunales del Instituto Nacional de Estadísticas [@ine2017codigos], utilizando el sistema de codificación nacional de cinco dígitos donde los dos primeros dígitos (13) identifican a la Región Metropolitana. Esto permitió el filtrado específico de los datos regionales y su posterior agregación por comuna.
+
+## Procesamiento de Datos
+
+El procesamiento de datos se realizó completamente en el entorno R versión 4.3.0 [@rcoreteam2023] utilizando el paquete data.table para el manejo eficiente de grandes volúmenes de información [@dowle2023datatable]. El flujo de procesamiento comenzó con la lectura automatizada de todos los archivos REM disponibles mediante la función list.files con patrón de búsqueda específico para archivos SerieA. Cada archivo fue importado usando fread con especificación del separador de punto y coma y la codificación correspondiente según el año.
+
+Posteriormente se aplicó un filtrado territorial para seleccionar únicamente los registros correspondientes a la Región Metropolitana mediante la función grepl aplicada al campo IdComuna, buscando códigos que comenzaran con "13". Se realizó entonces un filtrado por códigos de prestación, seleccionando los 18 códigos ARO definidos previamente mediante el operador %in% sobre el campo CodigoPrestacion. Los datos mensuales contenidos en las columnas Col01 hasta Col12 fueron sumados para obtener totales anuales por comuna y prestación, convirtiendo previamente estas columnas a formato numérico para manejar adecuadamente los valores faltantes.
+
+La construcción de las bases analíticas involucró la separación entre población general y con violencia de género. Para la población general se calculó la diferencia entre Col01 y Col12 (o Col02 según el código), mientras que para población con VG se utilizaron directamente los valores de Col12 o Col02. Los códigos de prestación fueron recodificados a nombres descriptivos para facilitar la interpretación. Se utilizó la función pivot_wider para transformar los datos del formato largo al formato ancho, generando columnas separadas para cada condición ARO.
+
+## Cálculo de Indicadores
+
+Las tasas de incidencia se calcularon siguiendo la metodología epidemiológica estándar [@rothman2008modern], dividiendo el número de casos de cada condición entre el total de gestantes ingresadas y multiplicando por 1000 para expresar los resultados por cada 1000 gestantes. Este cálculo se realizó por separado para la población general sin violencia de género y para la población con violencia de género, generándose tasas específicas para cada una de las 13 condiciones ARO analizadas, cada una de las 52 comunas de la región y cada uno de los 8 años del período de estudio. La formula ocupada es 
+
+Tasa de hospitalización en unidades de alto riesgo obstétrico por comuna, calculada como:
+
+$$\text{Tasa ARO} = \frac{\text{Número de ingresos ARO}}{\text{Total de gestantes en control}} \times 1000$$
+
+
+Para la comparación entre comunas se utilizarán tasas estandarizadas directas (DSR) [@chiang1961standard]:
+
+$$DSR = \sum_{i} \left(\frac{n_i}{N_i}\right) \times P_i$$
+
+Donde $n_i$ representa los casos en el estrato $i$, $N_i$ la población en riesgo del estrato $i$, y $P_i$ la población estándar del estrato $i$.
+
+Para comparar las tasas entre población con y sin violencia de género se calculará la Razón Estandarizada de Tasas (SRR) [@breslow1987statistical]:
+
+$$SRR = \frac{DSR_a}{DSR_b}$$
+
+Con varianza logarítmica:
+
+$$\text{var}(\log(SRR)) = \frac{v_a}{DSR_a^2} + \frac{v_b}{DSR_b^2}$$
+
+Y el intervalo de confianza al 95%:
+
+$$CI = \exp\left[\log(SRR) \pm z_{\alpha/2}\sqrt{\text{var}(\log(SRR))}\right]$$
+
+
+Las razones de tasas se calcularon para comparar la prevalencia entre poblaciones [@szklo2014epidemiology], dividiendo la tasa observada en población con VG entre la tasa correspondiente en población sin VG. Valores superiores a 1 indicaron mayor prevalencia en población con violencia de género, mientras que valores inferiores a 1 sugirieron menor prevalencia. Para el manejo de divisiones por cero cuando no existían casos en población general, se asignó valor NA que posteriormente fue reemplazado por 0 mediante la función replace_na.
+
+## Análisis Estadístico
+
+El análisis fue predominantemente descriptivo, centrándose en la caracterización de patrones temporales y espaciales. Para el análisis temporal se examinaron las tendencias mediante visualización de series de tiempo para cada condición ARO [@cleveland1990stl], identificando visualmente cambios en las tasas durante el período 2017-2024. Se calcularon cambios absolutos y porcentuales entre el inicio y fin del período para cada comuna.
+
+El análisis espacial se basó en la visualización mediante mapas coropléticos utilizando el paquete chilemapas [@pacheco2023chilemapas], que proporciona los polígonos geoespaciales de las comunas chilenas. Los mapas se generaron para los años 2017 y 2024, tanto para población general como con violencia de género, utilizando escalas de color graduadas para representar la magnitud de las frecuencias absolutas. Se calcularon además mapas de cambio porcentual y de proporción VG/General para identificar patrones de evolución territorial.
+
+Para la identificación de perfiles territoriales se aplicó el algoritmo k-means [@hartigan1979kmeans] con k=4 clusters, agrupando las comunas según sus tasas de las diferentes condiciones ARO. La selección de 4 clusters se realizó mediante inspección visual de los resultados sin aplicación formal de métodos de validación. Las variables fueron estandarizadas antes del clustering para evitar el efecto de las diferentes escalas de medición.
+
+El análisis de correlación entre condiciones ARO se realizó mediante el coeficiente de correlación de Pearson [@pearson1895correlation] a nivel agregado comunal, generando una matriz de correlación que fue visualizada mediante el paquete corrplot [@wei2017corrplot]. Se aplicó clustering jerárquico para el ordenamiento óptimo de las variables en la visualización [@friendly2002corrgrams].
+
+## Visualización de Datos
+
+La estrategia de visualización siguió los principios de la gramática de gráficos implementados en ggplot2 [@wickham2016ggplot2]. Se estableció una codificación consistente de colores para las 13 condiciones ARO analizadas, facilitando la comparación entre diferentes gráficos. Las escalas fueron ajustadas según el tipo de variable, utilizando escalas lineales para tasas y escalas divergentes para razones y cambios porcentuales [@tufte2001visual].
+
+Se generaron cuatro grupos principales de visualizaciones correspondientes a las figuras 1 a 4 con sus respectivas alternativas, totalizando 17 gráficos. El primer grupo mostró la evolución temporal mediante gráficos de líneas múltiples, áreas apiladas para visualizar composición [@few2012show], mapas de calor para patrones bidimensionales [@wilkinson2009history] y análisis de tendencias para las cinco condiciones más prevalentes. El segundo grupo presentó la distribución espacial mediante mapas coropléticos con diferentes métricas. El tercer grupo comparó comunas mediante gráficos de dispersión con codificación múltiple, barras apiladas horizontales y matrices de correlación. El cuarto grupo analizó trayectorias temporales por comuna mediante facetas, ridge plots para distribuciones evolutivas, análisis de velocidad de cambio y matrices de trayectorias.
+
+## Software Utilizado
+
+Todo el análisis se realizó en R [@rcoreteam2023] con RStudio como entorno de desarrollo integrado. Los paquetes principales incluyeron tidyverse para manipulación y visualización de datos [@wickham2019tidyverse], data.table para procesamiento eficiente de grandes conjuntos de datos [@dowle2023datatable], ggplot2 para visualización [@wickham2016ggplot2], chilemapas para datos geoespaciales de Chile [@pacheco2023chilemapas], corrplot para visualización de correlaciones [@wei2017corrplot], ggridges para ridge plots [@wilke2021ggridges] y patchwork para composición de gráficos múltiples [@pedersen2020patchwork]. Se utilizó además knitr para la generación de documentos reproducibles, naniar para exploración de datos faltantes [@tierney2019naniar], y DT para tablas interactivas en el documento final.
+
+## Control de Calidad
+
+La validación de datos se realizó mediante múltiples verificaciones durante el procesamiento. Se identificaron valores faltantes que fueron manejados según su naturaleza, reemplazando por cero cuando representaban ausencia real de casos y manteniendo como NA cuando indicaban datos no disponibles. Se verificó que las tasas calculadas estuvieran dentro del rango válido de 0 a 1000 por mil gestantes. La identificación de valores atípicos se realizó mediante inspección visual de las distribuciones y gráficos generados, sin aplicación de métodos estadísticos formales de detección de outliers.
+
+## Consideraciones Éticas
+
+El estudio utilizó exclusivamente datos agregados de acceso público sin identificadores individuales, por lo que no requirió aprobación de comité de ética según la normativa nacional vigente [@minsal2013etica]. No se tuvo acceso a información individual de pacientes ni datos que permitieran la identificación de personas específicas. El análisis y reporte siguió las guías STROBE para estudios observacionales en lo aplicable a estudios ecológicos [@vonelm2007strobe].
+
+## Limitaciones Metodológicas
+
+Al tratarse de un estudio ecológico, los hallazgos están sujetos a la falacia ecológica [@robinson1950ecological], por lo que las asociaciones observadas a nivel comunal no pueden inferirse directamente a nivel individual. Las diferencias entre comunas pueden reflejar características poblacionales agregadas que no necesariamente aplican a gestantes individuales dentro de cada comuna.
+
+La calidad del registro en el sistema REM puede variar entre establecimientos y comunas [@bass2012rem], existiendo posibilidad de subregistro diferencial que podría afectar las comparaciones. Los cambios observados en el tiempo pueden reflejar tanto variaciones epidemiológicas reales como modificaciones en los criterios diagnósticos, mejoras en los sistemas de registro o efectos de intervenciones no documentadas [@porta2014dictionary].
+
+La categoría "Otras Patologías del Embarazo" agrupa condiciones heterogéneas no especificadas, lo que limita la interpretación específica de esta categoría que representa la mayor proporción de casos [@greenland1999concepts]. Similarmente, la dicotomización de la violencia de género en presente/ausente simplifica un fenómeno complejo y gradual que puede tener diferentes manifestaciones e intensidades [@altman2006dichotomizing].
+
+La ausencia de denominadores poblacionales específicos por edad y otras características demográficas impidió el cálculo de tasas estandarizadas, limitando la comparabilidad entre comunas con diferentes estructuras poblacionales. Finalmente, el período de estudio incluyó los años de pandemia COVID-19 (2020-2021), cuyos efectos sobre los patrones de atención y registro no pudieron ser aislados del análisis.
+
+## Reproducibilidad
+
+Para garantizar la reproducibilidad del análisis [@peng2011reproducible], todo el código R fue documentado y organizado en un script único. Se especificó set.seed(123) para los análisis que involucraron procesos aleatorios como el clustering k-means. El ambiente computacional incluyó R versión 4.3.0 con las versiones específicas de paquetes documentadas en el script, permitiendo la replicación exacta de los resultados presentados.
+
+
+```{r message=FALSE, warning=FALSE}
+install_and_load_packages <- function(packages) {
+  for (package in packages) {
+    if (!require(package, character.only = TRUE)) {
+      install.packages(package)
+      library(package, character.only = TRUE)
+    }
+  }
+}
+
+necessary_packages <- c("knitr", "tidyverse", "naniar","kableExtra", "DT", 
+                        "readr", "naniar", "table1", "summarytools","readxl", 
+                        "data.table", "stringr", "ggbreak","ggpubr","chilemapas", 
+                        "ggrepel", "plotly", "viridis", "corrplot", "ggridges",
+                        "gganimate", "patchwork")
+
+install_and_load_packages(necessary_packages)
+
+opts_chunk$set(
+  echo = TRUE,
+  warning = FALSE,
+  message = FALSE)
+
+Sys.setenv("VROOM_CONNECTION_SIZE" = 100000000000)
+```
+
+
+```{r}
+file_paths <- list.files(paste0(gsub("/docs", "", getwd()), "/Datos/"), 
+                         pattern = "SerieA_.*\\.(txt|csv)$", full.names = TRUE)
+
+lista_datos <- lapply(file_paths, function(file) {
+  fread(file, sep = ";", encoding = ifelse(grepl("2024", file), "Latin-1", "UTF-8"))
+})
+
+names(lista_datos) <- gsub(".*_(\\d{4}).*", "\\1", basename(file_paths))
+
+# Aplicar filtro considerando que IdComuna es integer
+lista_datos <- lapply(lista_datos, function(dt) {
+  dt[grepl("^13", as.character(IdComuna))]
+})
+
+# Vector con los códigos que quieres filtrar
+codigos_filtrar <- c("01080008", "01080010", "01080009", "01090050",
+                     "05810010", "01090040", "05810020", "24100700",
+                     "01080017", "24090050", "24090060", "01080018",
+                     "01080019", "05810030", "05990000", "05990001",
+                     "05990002", "24100800")
+
+# Aplicar filtro a cada elemento de la lista
+lista_datos <- lapply(lista_datos, function(dt) {
+  dt[CodigoPrestacion %in% codigos_filtrar]
+})
+
+lista_datos_colapsados_anio <- lapply(lista_datos, function(dt) {
+  
+  # Identificar columnas que comienzan con "Col"
+  columnas_sumar <- grep("^Col", names(dt), value = TRUE)
+  
+  # Convertir explícitamente columnas "Col" a numéricas
+  dt[, (columnas_sumar) := lapply(.SD, function(x) as.numeric(as.character(x))), .SDcols = columnas_sumar]
+  
+  # Realizar la suma agrupada
+  dt[, lapply(.SD, sum, na.rm = TRUE), 
+       by = .(CodigoPrestacion, IdComuna), 
+       .SDcols = columnas_sumar]
+})
+```
+
+```{r}
+# Vector con los códigos que quieres filtrar
+codigos_filtrar <- c("01080008", "01080010", "01080009", "01090050")
+
+# Aplicar filtro a cada elemento de la lista
+lista_datos_prenatal <- lapply(lista_datos_colapsados_anio, function(dt) {
+  dt[CodigoPrestacion %in% codigos_filtrar]
+})
+
+# Vector con los códigos que quieres filtrar
+codigos_filtrar <- c("05810010", "01090040", "05810020", "24100700",
+                     "01080017", "24090050", "24090060", "01080018",
+                     "01080019", "05810030", "05990000", "05990001",
+                     "05990002", "24100800")
+
+# Aplicar filtro a cada elemento de la lista
+lista_datos_aro <- lapply(lista_datos_colapsados_anio, function(dt) {
+  dt[CodigoPrestacion %in% codigos_filtrar]
+})
+
+
+# Unir todas las bases de datos en una sola
+datos_prenatal <- rbindlist(lista_datos_prenatal, idcol = "Ano", use.names = TRUE, fill = TRUE) %>% 
+  select(Ano,CodigoPrestacion,IdComuna,Col01,Col12) %>% 
+  mutate('Ingreso General' = Col01 - Col12) %>% rename("Ingreso VG." = Col12) %>% 
+  select(-Col01) %>%
+  mutate(CodigoPrestacion = recode(CodigoPrestacion,
+    "01080008" = "Gestantes Ingresadas",
+    "01080010" = "Primigestas Ingresadas",
+    "01080009" = "Gestantes Ingresadas antes de las 14 Semanas",
+    "01090050" = "Gestantes con Embarazo no Planificado",
+    .default = CodigoPrestacion
+  )) %>%
+  pivot_wider(
+    id_cols = c(Ano, IdComuna),
+    names_from = CodigoPrestacion,
+    values_from = c(`Ingreso VG.`, `Ingreso General`),
+    names_glue = "{CodigoPrestacion} {.value}"
+  ) %>%
+  mutate(
+    `Total Ingreso VG.` = rowSums(select(., contains("Ingreso VG.")), na.rm = TRUE),
+    `Total Ingreso General` = rowSums(select(., contains("Ingreso General")), na.rm = TRUE)
+  )
+
+datos_aro <- rbindlist(lista_datos_aro, idcol = "Ano", use.names = TRUE, fill = TRUE) %>% 
+  select(Ano,CodigoPrestacion,IdComuna,Col01,Col02) %>% 
+  mutate('Ingreso General' = Col01 - Col02) %>% rename("Ingreso VG." = Col02) %>% 
+  select(-Col01) %>%
+  mutate(CodigoPrestacion = recode(CodigoPrestacion,
+    "05810010" = "Nº de Gestantes Ingresadas ARO.",
+    "01090040" = "Preeclampsia (PE)",
+    "05810020" = "Síndrome Hipertensivo del Embarazo (SHE)",
+    "24100700" = "Factores de Riesgo y Condicionantes de Parto Prematuro",
+    "01080017" = "Retardo Crecimiento Intrauterino (RCIU)",
+    "24090050" = "Sífilis",
+    "24090060" = "VIH",
+    "01080018" = "Diabetes",
+    "01080019" = "Cesárea Anterior",
+    "05810030" = "Malformación Congénita",
+    "05990000" = "Hipotiroidismo",
+    "05990001" = "Diabetes Gestacional",
+    "05990002" = "Hipertensión Crónica",
+    "24100800" = "Otras Patologías del Embarazo",
+    .default = CodigoPrestacion
+  )) %>% 
+  pivot_wider(
+    id_cols = c(Ano, IdComuna),
+    names_from = CodigoPrestacion,
+    values_from = c(`Ingreso VG.`, `Ingreso General`),
+    names_glue = "{CodigoPrestacion} {.value}"
+  ) 
+
+datos <- datos_prenatal %>% 
+  select(Ano, IdComuna, `Total Ingreso General`,`Total Ingreso VG.`) %>% 
+  full_join(., datos_aro, by=c("Ano", "IdComuna")) %>%
+  mutate(across(everything(), ~replace_na(.x, 0))) %>% 
+  mutate(
+    `Total Ingreso VG.` = `Total Ingreso VG.` + `Nº de Gestantes Ingresadas ARO. Ingreso VG.`,
+    `Total Ingreso General` = `Total Ingreso General` + `Nº de Gestantes Ingresadas ARO. Ingreso General`) 
+
+datos_total <- datos %>%
+  group_by(IdComuna) %>%
+  summarise(across(where(is.numeric), sum, na.rm = TRUE)) %>%
+  mutate(Ano = "Total")
+
+# Combinar la fila de totales con el dataframe original
+datos <- bind_rows(datos, datos_total) %>%
+  mutate(Comuna = recode(as.character(IdComuna),
+    "13101" = "Santiago",
+    "13102" = "Cerrillos",
+    "13103" = "Cerro Navia",
+    "13104" = "Conchalí",
+    "13105" = "El Bosque",
+    "13106" = "Estación Central",
+    "13107" = "Huechuraba",
+    "13108" = "Independencia",
+    "13109" = "La Cisterna",
+    "13110" = "La Florida",
+    "13111" = "La Granja",
+    "13112" = "La Pintana",
+    "13113" = "La Reina",
+    "13114" = "Las Condes",
+    "13115" = "Lo Barnechea",
+    "13116" = "Lo Espejo",
+    "13117" = "Lo Prado",
+    "13118" = "Macul",
+    "13119" = "Maipú",
+    "13120" = "Ñuñoa",
+    "13121" = "Pedro Aguirre Cerda",
+    "13122" = "Peñalolén",
+    "13123" = "Providencia",
+    "13124" = "Pudahuel",
+    "13125" = "Quilicura",
+    "13126" = "Quinta Normal",
+    "13127" = "Recoleta",
+    "13128" = "Renca",
+    "13129" = "San Joaquín",
+    "13130" = "San Miguel",
+    "13131" = "San Ramón",
+    "13132" = "Vitacura",
+    "13201" = "Puente Alto",
+    "13202" = "Pirque",
+    "13203" = "San José de Maipo",
+    "13301" = "Colina",
+    "13302" = "Lampa",
+    "13303" = "Tiltil",
+    "13401" = "San Bernardo",
+    "13402" = "Buin",
+    "13403" = "Calera de Tango",
+    "13404" = "Paine",
+    "13501" = "Melipilla",
+    "13502" = "Alhué",
+    "13503" = "Curacaví",
+    "13504" = "María Pinto",
+    "13505" = "San Pedro",
+    "13601" = "Talagante",
+    "13602" = "El Monte",
+    "13603" = "Isla de Maipo",
+    "13604" = "Padre Hurtado",
+    "13605" = "Peñaflor",
+    .default = as.character(IdComuna)))
+
+datos_total <- datos %>%
+  group_by(`Ano`) %>%
+  summarise(across(where(is.numeric), sum, na.rm = TRUE)) %>%
+  mutate(Comuna = "Total")
+
+datos <- bind_rows(datos, datos_total)
+
+datos <- datos %>% 
+  mutate(`Tasa de gestantes de ARO sin VG. (cada 1000)` = `Nº de Gestantes Ingresadas ARO. Ingreso General`/`Total Ingreso General`*1000,
+         `Tasa de gestantes de ARO con VG. (cada 1000)` = `Nº de Gestantes Ingresadas ARO. Ingreso VG.`/`Total Ingreso VG.`*1000,
+         `Razón de tasas (T. ARO con VG./T. ARO sin VG.)` = `Tasa de gestantes de ARO con VG. (cada 1000)`/`Tasa de gestantes de ARO sin VG. (cada 1000)`) %>% 
+  mutate(across(where(is.numeric), ~replace_na(.x, 0))) %>% rename("Año" = Ano) %>% 
+  mutate(`Año` = as.factor(`Año`), 
+         Comuna = as.factor(`Comuna`))
+
+# Calcular tasas
+datos <- datos %>%
+  mutate(across(contains("Ingreso General") & !starts_with("Total"), 
+                ~ .x / `Total Ingreso General` * 1000,
+                .names = "Tasa {col} (cada 1000)")) %>%
+  mutate(across(contains("Ingreso VG.") & !starts_with("Total"), 
+                ~ .x / `Total Ingreso VG.` * 1000,
+                .names = "Tasa {col} (cada 1000)")) %>% 
+  mutate(across(where(is.numeric), ~replace_na(.x, 0)))
+
+# Vector con los nombres base de las columnas que quieres comparar
+variables <- c("Preeclampsia (PE)",
+               "Diabetes",
+               "Síndrome Hipertensivo del Embarazo (SHE)",
+               "Sífilis",
+               "Malformación Congénita",
+               "Retardo Crecimiento Intrauterino (RCIU)",
+               "Cesárea Anterior",
+               "Factores de Riesgo y Condicionantes de Parto Prematuro",
+               "VIH",
+               "Otras Patologías del Embarazo",
+               "Diabetes Gestacional",
+               "Hipertensión Crónica",
+               "Hipotiroidismo")
+
+# Crear automáticamente las columnas de razón de tasas
+for (var in variables) {
+  col_general <- paste0("Tasa ", var, " Ingreso General (cada 1000)")
+  col_vg <- paste0("Tasa ", var, " Ingreso VG. (cada 1000)")
+  nueva_col <- paste0("Razón de tasas ", var, " (T. con VG./T. sin VG.)")
+  
+  datos <- datos %>%
+    mutate(!!nueva_col := ifelse(.data[[col_general]] != 0,
+                                 .data[[col_vg]] / .data[[col_general]],
+                                 NA))
+}
+
+datos <- datos %>% mutate(across(where(is.numeric), ~replace_na(.x, 0)))
+```
+
+```{r}
+# Ordenamiento de columnas para tablas
+# 1. Columnas que quiero dejar fijas al inicio
+fijas <- c("Año", "Comuna", "Total Ingreso General", "Total Ingreso VG.", 
+           "Nº de Gestantes Ingresadas ARO. Ingreso General", 
+           "Nº de Gestantes Ingresadas ARO. Ingreso VG.")
+
+# 2. Columnas a reordenar
+otras <- setdiff(names(datos), fijas)
+
+# Función que quita del nombre el texto " Ingreso General" o " Ingreso VG."
+get_base_name <- function(x) {
+  x %>%
+    str_replace(" Ingreso General", "") %>%
+    str_replace(" Ingreso VG\\.", "") %>%
+    str_trim()
+}
+
+# Creamos un tibble con la columna original y su "base"
+df_cols <- tibble(
+  col_original = otras,
+  col_base     = get_base_name(otras),
+  tipo         = case_when(
+    str_detect(otras, "Ingreso General") ~ 1,
+    str_detect(otras, "Ingreso VG\\.")   ~ 2,
+    TRUE ~ 99
+  )
+)
+
+# 3. Reordenamos
+df_cols <- df_cols %>%
+  arrange(col_base, tipo)
+
+# Vector final de columnas en el orden deseado
+nuevo_orden <- c(fijas, df_cols$col_original)
+
+# Finalmente, reordenamos el data frame
+datos_ordenados <- datos %>%
+  select(all_of(nuevo_orden)) %>%
+  select(
+    everything(),
+    -IdComuna,
+    -starts_with("Tasa"),
+    -starts_with("Razón"))
+
+# Segunda versión de ordenamiento con tasas
+fijas2 <- c("Año", "Comuna", "Tasa de gestantes de ARO sin VG. (cada 1000)", 
+           "Tasa de gestantes de ARO con VG. (cada 1000)", 
+           "Razón de tasas (T. ARO con VG./T. ARO sin VG.)")
+
+otras2 <- setdiff(names(datos), fijas2)
+
+get_base_name2 <- function(x) {
+  x %>%
+    str_replace(" Ingreso General", "") %>%
+    str_replace(" Ingreso VG\\.", "") %>%
+    str_replace("Tasa ", "") %>%
+    str_replace("Razón de tasas ", "") %>%
+    str_replace("\\(cada 1000\\)", "") %>%
+    str_replace("\\(T\\. con VG\\./T\\. sin VG\\.\\)", "") %>%
+    str_trim()
+}
+
+df_cols2 <- tibble(col_original = otras2) %>%
+  mutate(
+    col_base = get_base_name2(col_original),
+    tipo = case_when(
+      str_detect(col_original, regex("Ingreso General \\(cada 1000\\)")) ~ 1,
+      str_detect(col_original, regex("Ingreso VG\\. \\(cada 1000\\)"))   ~ 2,
+      str_detect(col_original, regex("Razón"))           ~ 3,
+      TRUE                                               ~ 99
+    )
+  )
+
+df_cols2 <- df_cols2 %>%
+  arrange(col_base, tipo)
+
+nuevo_orden2 <- c(fijas2, df_cols2$col_original)
+
+datos_ordenados2 <- datos %>%
+  select(all_of(nuevo_orden2)) %>%
+  select(
+    everything(),
+    -IdComuna,
+    -ends_with("Ingreso General"),
+    -ends_with("Ingreso VG."))
+```
+
+# Resultados
+
+```{r}
+# Tabla 1: Datos generales
+datatable(
+  datos_ordenados,
+  filter = 'top',
+  options = list(pageLength = 20,
+                 scrollX = TRUE,
+                 scrollY = "800px",
+                 autoWidth = TRUE)
+)
+```
+
+```{r}
+# Tabla 2: Datos con tasas
+datatable(
+  datos_ordenados2,
+  filter = 'top',
+  options = list(
+    pageLength = 20,
+    scrollX = TRUE,
+    scrollY = "800px",
+    autoWidth = TRUE
+  )
+)
+```
+
+
+
+
+## Figura 1: Evolución temporal de lastasas de ingreso ARO
+
+La Figura 1 presenta la evolución temporal de las tasas de ingreso al programa ARO durante el período 2017-2024 en tres paneles diferenciados. En el panel superior, que muestra las tasas en población general sin violencia de género, se observa que las "Otras Patologías del Embarazo" mantuvieron consistentemente las tasas más elevadas durante todo el período, con valores que oscilaron entre 72.08 por mil gestantes en 2021 y 90.40 por mil en 2024. Esta categoría dominó visualmente el gráfico, representando aproximadamente el 40-50% del total de condiciones ARO. La segunda condición más prevalente fueron los "Factores de Riesgo y Condicionantes de Parto Prematuro", que mostraron un patrón temporal distintivo con una disminución inicial desde 17.01 por mil en 2017 hasta 14.88 por mil en 2019, seguida de un incremento progresivo que alcanzó 26.00 por mil gestantes en 2024, el segundo valor más alto del período para cualquier condición después de "Otras Patologías".
+
+La Cesárea Anterior presentó una tendencia creciente estable y sostenida a lo largo del período analizado, incrementándose desde 16.82 por mil gestantes en 2017 hasta 19.15 por mil en 2024. En contraste marcado, la Diabetes no gestacional experimentó una disminución pronunciada, descendiendo desde 21.58 por mil en 2017 hasta 6.97 por mil en 2024, lo que representa una reducción de aproximadamente dos tercios del valor inicial. Notablemente, la Diabetes Gestacional apareció en los registros únicamente a partir de 2021, con valores que fluctuaron entre 11.49 y 18.57 por mil gestantes, sugiriendo posibles cambios en los criterios de clasificación o sistemas de registro. Las condiciones con menor prevalencia, incluyendo el Retardo del Crecimiento Intrauterino, la Sífilis y el VIH, mantuvieron tasas consistentemente inferiores a 1 por mil gestantes durante la mayor parte del período estudiado, con múltiples años registrando valores de cero para estas condiciones.
+
+El panel medio de la Figura 1 revela patrones marcadamente diferentes en la población con violencia de género. El hallazgo más notable fue el comportamiento del Síndrome Hipertensivo del Embarazo, que presentó un pico excepcional de 36.03 por mil gestantes en 2020, valor que supera ampliamente cualquier otra observación en esta población durante el período estudiado. Este pico fue seguido por una disminución progresiva hasta alcanzar 7.21 por mil en 2024. Las "Otras Patologías del Embarazo" en esta población mostraron una variabilidad considerable, con un máximo de 21.27 por mil en 2018 y una disminución dramática hasta 1.06 por mil en 2024. La mayoría de las condiciones presentaron mayor variabilidad interanual comparada con la población general, con múltiples condiciones registrando valores de cero en varios años, lo que indica ausencia completa de casos o posibles problemas de registro.
+El panel inferior de la Figura 1 presenta las razones entre las tasas con VG y sin VG, donde valores superiores a 1 indican mayor prevalencia en población con VG. La Sífilis mostró consistentemente las razones más elevadas, alcanzando un máximo de 2.7 en 2017, lo que indica una prevalencia 2.7 veces mayor en gestantes con VG comparadas con aquellas sin VG. El VIH también presentó razones superiores a 1 en varios años, con un valor máximo de 1.23 en 2017. El Síndrome Hipertensivo del Embarazo mostró una razón de 2.04 en 2020, coincidiendo con el pico observado en valores absolutos. En contraste, la mayoría de las condiciones presentaron razones inferiores a 1 durante la mayor parte del período, indicando menor prevalencia en población con VG, particularmente notable en condiciones como Cesárea Anterior y Diabetes Gestacional.
+
+
+```{r fig.height=16, fig.width=12}
+# Paso 1: Crear el data frame para la figura 1
+df_fig1 <- datos_ordenados2 %>% 
+  filter(Comuna == "Total" & `Año` != "Total") %>% 
+  select(
+    `Año`, `Comuna`, 
+    ends_with("Ingreso General (cada 1000)"), 
+    -`Tasa Nº de Gestantes Ingresadas ARO. Ingreso General (cada 1000)`
+  ) %>%
+  pivot_longer(
+    cols      = ends_with("Ingreso General (cada 1000)"), 
+    names_to  = "ARO",           
+    values_to = "Tasa"          
+  ) %>%
+  mutate(
+    ARO = str_remove(ARO, "Tasa "),             
+    ARO = str_remove(ARO, " Ingreso General \\(cada 1000\\)"),  
+    ARO = str_trim(ARO)
+  )
+
+# Paso 2: Crear la figura
+p1 <- ggplot(df_fig1, aes(x = as.factor(Año), y = Tasa, color = ARO, group = ARO)) +
+  geom_line(size = 0.8, alpha = 0.5) +
+  geom_text(aes(label = round(Tasa, 2)), 
+            vjust = -0.5, size = 3.5, show.legend = FALSE) +
+  labs(
+    x = "Año", 
+    y = "Tasa de Ingreso General (cada 1000 gestantes.)",
+    color = "Enf. de ARO."
+  ) +
+  theme_minimal() +
+  scale_color_manual(values = c(
+    "Cesárea Anterior"                                       = "red",
+    "Diabetes"                                               = "orange",
+    "Diabetes Gestacional"                                   = "gold",
+    "Factores de Riesgo y Condicionantes de Parto Prematuro" = "green",
+    "Hipertensión Crónica"                                   = "blue",
+    "Hipotiroidismo"                                         = "purple",
+    "Malformación Congénita"                                 = "darkgreen",
+    "Otras Patologías del Embarazo"                          = "pink",
+    "Preeclampsia (PE)"                                      = "cyan",
+    "Retardo Crecimiento Intrauterino (RCIU)"                = "dodgerblue",
+    "Sífilis"                                                = "gray40",
+    "Síndrome Hipertensivo del Embarazo (SHE)"               = "tomato",
+    "VIH"                                                    = "deeppink"
+  )) +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    legend.position = "top"
+  )
+
+# Repetir para segunda figura
+df_fig2 <- datos_ordenados2 %>% 
+  filter(Comuna == "Total" & `Año` != "Total") %>% 
+  select(`Año`,`Comuna`, ends_with("Ingreso VG. (cada 1000)")) %>%
+  pivot_longer(
+    cols      = ends_with("Ingreso VG. (cada 1000)"), 
+    names_to  = "ARO",
+    values_to = "Tasa"
+  ) %>%
+  mutate(
+    ARO = str_remove(ARO, "Tasa "),
+    ARO = str_remove(ARO, " Ingreso VG\\. \\(cada 1000\\)"),
+    ARO = str_trim(ARO)
+  )
+
+p2 <- ggplot(df_fig2, aes(x = as.factor(Año), y = Tasa, color = ARO, group = ARO)) +
+  geom_line(size = 0.8, alpha = 0.5) +
+  geom_text(aes(label = round(Tasa, 2)), 
+            vjust = -0.5, size = 3.5, show.legend = FALSE) +
+  geom_hline(yintercept = 1, color = "red", linetype = "dashed", size = 0.7) +
+  labs(
+    x = "Año", 
+    y = "Tasa de Ingreso por VG. (cada 1000 gestantes)",
+    color = "Enf. de ARO."
+  ) +
+  theme_minimal() +
+  scale_color_manual(values = c(
+    "Cesárea Anterior"                                       = "red",
+    "Diabetes"                                               = "orange",
+    "Diabetes Gestacional"                                   = "gold",
+    "Factores de Riesgo y Condicionantes de Parto Prematuro" = "green",
+    "Hipertensión Crónica"                                   = "blue",
+    "Hipotiroidismo"                                         = "purple",
+    "Malformación Congénita"                                 = "darkgreen",
+    "Otras Patologías del Embarazo"                          = "pink",
+    "Preeclampsia (PE)"                                      = "cyan",
+    "Retardo Crecimiento Intrauterino (RCIU)"                = "dodgerblue",
+    "Sífilis"                                                = "gray40",
+    "Síndrome Hipertensivo del Embarazo (SHE)"               = "tomato",
+    "VIH"                                                    = "deeppink"
+  )) +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    legend.position = "top"
+  )
+
+# Tercera figura
+df_fig3 <- datos_ordenados2 %>% 
+  filter(Comuna == "Total" & `Año` != "Total") %>% 
+  select(`Año`,`Comuna`, starts_with("Razón"), -`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`) %>%
+  pivot_longer(
+    cols      = starts_with("Razón de tasas "),
+    names_to  = "ARO",
+    values_to = "Razón"
+  ) %>%
+  mutate(
+    ARO = str_remove(ARO, "Razón de tasas "),
+    ARO = str_remove(ARO, "\\(T\\. con VG\\./T\\. sin VG\\.\\)"),
+    ARO = str_trim(ARO)
+  )
+
+p3 <- ggplot(df_fig3, aes(x = as.factor(Año), y = Razón, color = ARO, group = ARO)) +
+  geom_line(size = 0.8, alpha = 0.5) +
+  geom_text(aes(label = round(Razón, 2)), 
+            vjust = -0.5, size = 3.5, show.legend = FALSE) +
+  geom_hline(yintercept = 1, color = "red", linetype = "dashed", size = 0.7) +
+  labs(
+    x = "Año", 
+    y = "Razón (T. con VG./T. sin VG.)",
+    color = "Enf. de ARO."
+  ) +
+  theme_minimal() +
+  scale_color_manual(values = c(
+    "Cesárea Anterior"                                       = "red",
+    "Diabetes"                                               = "orange",
+    "Diabetes Gestacional"                                   = "gold",
+    "Factores de Riesgo y Condicionantes de Parto Prematuro" = "green",
+    "Hipertensión Crónica"                                   = "blue",
+    "Hipotiroidismo"                                         = "purple",
+    "Malformación Congénita"                                 = "darkgreen",
+    "Otras Patologías del Embarazo"                          = "pink",
+    "Preeclampsia (PE)"                                      = "cyan",
+    "Retardo Crecimiento Intrauterino (RCIU)"                = "dodgerblue",
+    "Sífilis"                                                = "gray40",
+    "Síndrome Hipertensivo del Embarazo (SHE)"               = "tomato",
+    "VIH"                                                    = "deeppink"
+  )) +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    legend.position = "top"
+  )
+
+ggarrange(p1, p2, p3, 
+          ncol = 1, nrow = 3,
+          common.legend = TRUE,
+          legend = "top")
+
+ggsave("fig1_original.png", width = 12, height = 16, dpi = 900)
+```
+
+## Figura 1 Alternativa 1: Gráfico de Áreas Apiladas
+
+La Figura 1 Alternativa 1 presenta la composición de las tasas mediante gráficos de áreas apiladas que permiten visualizar la contribución proporcional de cada condición al total. En la población general, se observa que la altura total del área apilada varió entre aproximadamente 155 por mil gestantes en 2020 y 210 por mil en 2024, con "Otras Patologías del Embarazo" ocupando consistentemente la mayor proporción del área, representada en color amarillo brillante en la base del gráfico. La composición mostró cambios notables después de 2020, con un incremento en la proporción de Factores de Riesgo de Parto Prematuro y la aparición de Diabetes Gestacional como componente visible a partir de 2021. En contraste, el área correspondiente a Diabetes no gestacional mostró una reducción visible en su grosor, particularmente marcada entre 2020 y 2021.
+Para la población con VG, el gráfico de áreas apiladas reveló un patrón mucho más irregular, con cambios abruptos en la altura total que varió desde aproximadamente 25 por mil en 2019 hasta más de 70 por mil en 2020. Este pico en 2020 estuvo dominado por el Síndrome Hipertensivo del Embarazo, que ocupó más de la mitad del área total en ese año. La composición fue notablemente más variable que en la población general, sin una condición consistentemente dominante a lo largo del período, y con múltiples bandas de grosor cero indicando ausencia de casos para varias condiciones en años específicos.
+
+```{r fig.height=16, fig.width=12}
+# Alternativa 1: Áreas apiladas para mostrar la composición proporcional
+df_fig1_alt1 <- datos_ordenados2 %>% 
+  filter(Comuna == "Total" & `Año` != "Total") %>% 
+  select(`Año`, ends_with("Ingreso General (cada 1000)"), 
+         -`Tasa Nº de Gestantes Ingresadas ARO. Ingreso General (cada 1000)`) %>%
+  pivot_longer(
+    cols      = ends_with("Ingreso General (cada 1000)"), 
+    names_to  = "ARO",           
+    values_to = "Tasa"          
+  ) %>%
+  mutate(
+    ARO = str_remove(ARO, "Tasa "),             
+    ARO = str_remove(ARO, " Ingreso General \\(cada 1000\\)"),  
+    ARO = str_trim(ARO)
+  )
+
+p1_alt1 <- ggplot(df_fig1_alt1, aes(x = as.factor(Año), y = Tasa, fill = ARO, group = ARO)) +
+  geom_area(alpha = 0.7, position = "stack") +
+  labs(
+    title = "Composición de Tasas de Ingreso General por ARO",
+    x = "Año", 
+    y = "Tasa Acumulada (cada 1000 gestantes)",
+    fill = "Enf. de ARO"
+  ) +
+  theme_minimal() +
+  scale_fill_viridis_d(option = "turbo") +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    legend.position = "right"
+  )
+
+# Para VG
+df_fig2_alt1 <- datos_ordenados2 %>% 
+  filter(Comuna == "Total" & `Año` != "Total") %>% 
+  select(`Año`, ends_with("Ingreso VG. (cada 1000)")) %>%
+  pivot_longer(
+    cols      = ends_with("Ingreso VG. (cada 1000)"), 
+    names_to  = "ARO",
+    values_to = "Tasa"
+  ) %>%
+  mutate(
+    ARO = str_remove(ARO, "Tasa "),
+    ARO = str_remove(ARO, " Ingreso VG\\. \\(cada 1000\\)"),
+    ARO = str_trim(ARO)
+  )
+
+p2_alt1 <- ggplot(df_fig2_alt1, aes(x = as.factor(Año), y = Tasa, fill = ARO, group = ARO)) +
+  geom_area(alpha = 0.7, position = "stack") +
+  labs(
+    title = "Composición de Tasas de Ingreso VG por ARO",
+    x = "Año", 
+    y = "Tasa Acumulada (cada 1000 gestantes)",
+    fill = "Enf. de ARO"
+  ) +
+  theme_minimal() +
+  scale_fill_viridis_d(option = "turbo") +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    legend.position = "right"
+  )
+
+ggarrange(p1_alt1, p2_alt1,
+          ncol = 1, nrow = 2,
+          common.legend = TRUE,
+          legend = "right")
+
+ggsave("fig1_alternativa1.png", width = 12, height = 16, dpi = 900)
+```
+
+## Figura 1 Alternativa 2: Heatmap de Cambios Temporales
+
+El mapa de calor visualiza las razones VG/No VG para cada condición y año mediante una escala de colores. Los tonos rojos (valores >1) se concentraron principalmente en Sífilis y VIH a lo largo del período, y en SHE durante 2020. La Preeclampsia mostró un valor elevado (1.72) en 2020. La mayoría de las celdas presentaron tonos azules (valores <1 cada 1000 gestantes).
+
+Los valores extremos observados fueron: máximo de 2.7 para Sífilis (2017) y múltiples ceros indicando ausencia de casos en población de gestantes con VG para condiciones específicas en años determinados.
+
+```{r fig.height=10, fig.width=14}
+# Alternativa 2: Heatmap mostrando cambios año a año
+df_heatmap <- datos_ordenados2 %>% 
+  filter(Comuna == "Total" & `Año` != "Total") %>% 
+  select(`Año`, starts_with("Razón de tasas"), 
+         -`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`) %>%
+  pivot_longer(
+    cols = starts_with("Razón de tasas"),
+    names_to = "ARO",
+    values_to = "Razón"
+  ) %>%
+  mutate(
+    ARO = str_remove(ARO, "Razón de tasas "),
+    ARO = str_remove(ARO, "\\(T\\. con VG\\./T\\. sin VG\\.\\)"),
+    ARO = str_trim(ARO)
+  ) %>%
+  filter(Razón > 0) # Filtrar solo valores mayores a 0
+
+# Calcular límites basados en los datos reales
+max_val <- ceiling(max(df_heatmap$Razón, na.rm = TRUE))
+min_val <- 0
+
+p_heatmap <- ggplot(df_heatmap, aes(x = Año, y = ARO, fill = Razón)) +
+  geom_tile(color = "white", size = 0.5) +
+  geom_text(aes(label = round(Razón, 2)), color = "black", size = 3) +
+  scale_fill_gradient2(
+    low = "blue", 
+    mid = "white", 
+    high = "red",
+    midpoint = 1,
+    name = "Razón\n(VG/No VG)",
+    limits = c(min_val, max_val), # Usar límites calculados dinámicamente
+    oob = scales::squish # Comprimir valores fuera de rango si los hubiera
+  ) +
+  labs(
+    title = "Mapa de Calor: Razón de Tasas VG vs No VG por ARO",
+    subtitle = "Valores > 1 indican mayor prevalencia en población con VG",
+    x = "Año",
+    y = "Condición ARO"
+  ) +
+  theme_minimal() +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    axis.text.y = element_text(size = 9),
+    panel.grid = element_blank()
+  )
+
+print(p_heatmap)
+ggsave("fig1_alternativa2.png", width = 14, height = 10, dpi = 900)
+```
+
+## Figura 1 Alternativa 3: Análisis de Tendencias con Regresión
+
+Los gráficos de tendencias con intervalos de confianza para las 5 condiciones más prevalentes muestran patrones diferenciados. La Cesárea Anterior presentó una tendencia lineal creciente consistente. La Diabetes mostró una tendencia decreciente pronunciada. Los Factores de Riesgo de Parto Prematuro mostraron estabilidad hasta 2019, seguida de un incremento marcado. La Diabetes Gestacional apareció abruptamente en 2021. "Otras Patologías del Embarazo" mostró fluctuaciones sin tendencia clara.
+
+```{r fig.height=12, fig.width=14}
+# Alternativa 3: Tendencias con intervalos de confianza
+df_tendencias <- datos_ordenados2 %>% 
+  filter(Comuna == "Total" & `Año` != "Total") %>% 
+  select(`Año`, ends_with("Ingreso General (cada 1000)"), 
+         -`Tasa Nº de Gestantes Ingresadas ARO. Ingreso General (cada 1000)`) %>%
+  pivot_longer(
+    cols = ends_with("Ingreso General (cada 1000)"),
+    names_to = "ARO",
+    values_to = "Tasa"
+  ) %>%
+  mutate(
+    ARO = str_remove(ARO, "Tasa "),
+    ARO = str_remove(ARO, " Ingreso General \\(cada 1000\\)"),
+    ARO = str_trim(ARO),
+    Año_num = as.numeric(as.character(Año))
+  )
+
+# Seleccionar top 5 AROs por prevalencia promedio
+top_aros <- df_tendencias %>%
+  group_by(ARO) %>%
+  summarise(media = mean(Tasa, na.rm = TRUE)) %>%
+  arrange(desc(media)) %>%
+  slice_head(n = 5) %>%
+  pull(ARO)
+
+df_tendencias_top <- df_tendencias %>%
+  filter(ARO %in% top_aros)
+
+p_tendencias <- ggplot(df_tendencias_top, aes(x = Año_num, y = Tasa, color = ARO)) +
+  geom_point(size = 3, alpha = 0.7) +
+  geom_smooth(method = "lm", se = TRUE, alpha = 0.2) +
+  facet_wrap(~ ARO, scales = "free_y", ncol = 2) +
+  labs(
+    title = "Análisis de Tendencias Temporales - Top 5 AROs",
+    subtitle = "Con líneas de regresión e intervalos de confianza",
+    x = "Año",
+    y = "Tasa (cada 1000 gestantes)",
+    color = "Condición ARO"
+  ) +
+  theme_minimal() +
+  scale_color_brewer(palette = "Set1") +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    legend.position = "none"
+  )
+
+print(p_tendencias)
+ggsave("fig1_alternativa3.png", width = 14, height = 12, dpi = 900)
+```
+
+## Figura 2: Distribución geográfica de ingresos prenatales
+
+La Figura 2 muestra la distribución espacial de los ingresos prenatales en las 52 comunas de la Región Metropolitana mediante cuatro mapas coropléticos. En el panel superior izquierdo, correspondiente a ingresos generales sin VG en 2017, se observa una clara concentración de casos en las comunas del sector sur y poniente de la región. Puente Alto presentó el valor más alto con aproximadamente 12,270 ingresos, seguido por Maipú con 10,310 y San Bernardo con 7,460, visualizados mediante los tonos más oscuros en la escala de color que va desde rosa claro hasta púrpura oscuro. En marcado contraste, las comunas del sector oriente mostraron los valores más bajos, con Las Condes registrando 750 ingresos, Vitacura 380 y Lo Barnechea 320, representadas con los tonos más claros del gradiente de color.
+
+El patrón espacial para los ingresos con VG en 2017, mostrado en el panel superior derecho, presentó una distribución marcadamente diferente y más dispersa. No se observó el patrón centro-periferia característico de los ingresos generales, con valores máximos distribuidos de manera aparentemente aleatoria entre comunas periféricas. La escala de color, que utiliza un gradiente desde azul oscuro hasta verde claro con un rango de 0 a 455 casos, muestra que la mayoría de las comunas presentaron valores inferiores a 100 casos, con solo algunas excepciones notables en comunas específicas.
+
+Para 2024, los mapas inferiores revelan tanto persistencias como cambios en los patrones espaciales. El mapa de ingresos generales muestra una intensificación del patrón observado en 2017, con Puente Alto alcanzando el valor máximo de aproximadamente 16,500 ingresos, un incremento de más de 4,000 casos respecto a 2017. Maipú y San Bernardo mantuvieron su posición entre las comunas con mayores valores absolutos, mientras que comunas como Quilicura y Colina mostraron incrementos notables, evidenciados por el oscurecimiento de su tonalidad en el mapa. El patrón general de concentración en el sur y poniente versus bajos valores en el oriente se mantuvo e incluso se acentuó.
+El mapa de ingresos con VG para 2024 revela cambios significativos en la distribución espacial. San Pedro emergió con el valor más alto de 455 casos, seguido por La Barnechea con aproximadamente 380 casos, lo cual resulta notable dado el perfil socioeconómico típicamente asociado a esta comuna. El Monte e Isla de Maipo también presentaron valores elevados con 320 y 298 casos respectivamente. Esta redistribución sugiere cambios en los patrones de vulnerabilidad o en los sistemas de detección y registro entre ambos períodos.
+
+```{r fig.height=10, fig.width=16}
+map1.1 <- mapa_comunas %>% 
+  filter(codigo_region == 13) %>% 
+  rename("IdComuna" = codigo_comuna) %>% 
+  mutate(IdComuna = as.integer(IdComuna)) %>%
+  select(IdComuna, geometry) %>% 
+  left_join(., datos, by="IdComuna") %>% 
+  filter(`Año` == "2017" & `Comuna` != "Total")
+
+paleta <- c("#E63946", "#F28482", "#FFB3C1", "#9D4EDD", "#6A4C93")
+
+figmap1.1 <- ggplot(map1.1) + 
+  geom_sf(aes(fill = `Total Ingreso General`, geometry = geometry)) +
+  geom_sf_label(aes(label = Comuna, geometry = geometry), 
+                color = "white",
+                fill = NA,
+                label.size = 0,
+                size = 1.5) +
+  scale_fill_gradientn(
+    colours = rev(paleta), 
+    name = "Frecuencia de ingresos\na programa prenatal sin VG.",
+    limits = c(0, 16500),
+    breaks = c(0,2500, 5000, 7500, 10000, 12500, 15000)
+  ) +
+  labs(title = "Año 2017") +
+  theme_minimal() +
+  theme(axis.title.x = element_blank(),
+        axis.title.y = element_blank())
+
+map1.2 <- mapa_comunas %>% 
+  filter(codigo_region == 13) %>% 
+  rename("IdComuna" = codigo_comuna) %>% 
+  mutate(IdComuna = as.integer(IdComuna)) %>%
+  select(IdComuna, geometry) %>% 
+  left_join(., datos, by="IdComuna") %>% 
+  filter(`Año` == "2024" & `Comuna` != "Total")
+
+figmap1.2 <- ggplot(map1.2) + 
+  geom_sf(aes(fill = `Total Ingreso General`, geometry = geometry)) +
+  geom_sf_label(aes(label = Comuna, geometry = geometry), 
+                color = "white",
+                fill = NA,
+                label.size = 0,
+                size = 1.5) +
+  scale_fill_gradientn(
+    colours = rev(paleta), 
+    name = "Frecuencia de ingresos\na programa prenatal sin VG.",
+    limits = c(0, 16500),
+    breaks = c(0,2500, 5000, 7500, 10000, 12500, 15000)
+  ) +
+  labs(title = "Año 2024") +
+  theme_minimal() +
+  theme(axis.title.x = element_blank(),
+        axis.title.y = element_blank())
+
+paleta <- c("#1E88E5", "#42A5F5", "#90CAF9", "#66BB6A", "#A5D6A7")
+
+figmap2.1 <- ggplot(map1.1) + 
+  geom_sf(aes(fill = `Total Ingreso VG.`, geometry = geometry)) +
+  geom_sf_label(aes(label = Comuna, geometry = geometry), 
+                color = "white",
+                fill = NA,
+                label.size = 0,
+                size = 1.5) +
+  scale_fill_gradientn(
+    colours = rev(paleta), 
+    name = "Frecuencia de ingresos\na programa prenatal con VG.",
+    limits = c(0, 455),
+    breaks = c(0,50,100,150,200,250,300,350,400,455)
+  ) +
+  labs(title = "Año 2017") +
+  theme_minimal() +
+  theme(axis.title.x = element_blank(),
+        axis.title.y = element_blank())
+
+figmap2.2 <- ggplot(map1.2) + 
+  geom_sf(aes(fill = `Total Ingreso VG.`, geometry = geometry)) +
+  geom_sf_label(aes(label = Comuna, geometry = geometry), 
+                color = "white",
+                fill = NA,
+                label.size = 0,
+                size = 1.5) +
+  scale_fill_gradientn(
+    colours = rev(paleta), 
+    name = "Frecuencia de ingresos\na programa prenatal con VG.",
+    limits = c(0, 455),
+    breaks = c(0,50,100,150,200,250,300,350,400,455)
+  ) +
+  labs(title = "Año 2024") +
+  theme_minimal() +
+  theme(axis.title.x = element_blank(),
+        axis.title.y = element_blank())
+
+ggarrange(
+  figmap1.1, figmap2.1, figmap1.2, figmap2.2,
+  ncol = 2,
+  nrow = 2
+)
+
+ggsave("fig2_original.png", width = 16, height = 10, dpi = 900)
+```
+
+## Figura 2 Alternativa 1: Mapa de Cambio Porcentual (Similar)
+
+La Figura 2 Alternativa 1 presenta los cambios porcentuales entre 2017 y 2024 mediante mapas con escala divergente, donde el verde indica crecimiento, el rojo decrecimiento y el blanco estabilidad. Para los ingresos generales, San Pedro mostró el mayor incremento porcentual con un 68.3%, seguido por Quilicura con 52.1% y Colina con 48.7%. Estos incrementos, visualizados en verde intenso, contrastan con las comunas que experimentaron decrementos, mostradas en tonos rojos, como Curacaví con una disminución del 42.1% y Cerro Navia con -18.3%. Para los ingresos con VG, los cambios porcentuales fueron mucho más extremos, con varias comunas mostrando incrementos superiores al 200%, aunque estos valores deben interpretarse con cautela dado que parten de números base muy pequeños. Múltiples comunas aparecen en gris indicando ausencia de datos comparables, típicamente por tener valores cero en uno de los años comparados.
+
+```{r fig.height=10, fig.width=16}
+# Calcular cambios 2017-2024
+map_cambio <- mapa_comunas %>% 
+  filter(codigo_region == 13) %>% 
+  rename("IdComuna" = codigo_comuna) %>% 
+  mutate(IdComuna = as.integer(IdComuna)) %>%
+  select(IdComuna, geometry) %>% 
+  left_join(
+    datos %>% 
+      filter(`Año` %in% c("2017", "2024") & Comuna != "Total") %>%
+      select(IdComuna, Año, `Total Ingreso General`, `Total Ingreso VG.`) %>%
+      pivot_wider(names_from = Año, 
+                  values_from = c(`Total Ingreso General`, `Total Ingreso VG.`)) %>%
+      mutate(
+        Cambio_General_pct = (`Total Ingreso General_2024` - `Total Ingreso General_2017`) / 
+                            `Total Ingreso General_2017` * 100,
+        Cambio_VG_pct = (`Total Ingreso VG._2024` - `Total Ingreso VG._2017`) / 
+                       `Total Ingreso VG._2017` * 100
+      ),
+    by = "IdComuna"
+  )
+
+# Obtener nombres de comunas
+map_cambio <- map_cambio %>%
+  left_join(datos %>% 
+             filter(Año == "2024") %>% 
+             select(IdComuna, Comuna) %>% 
+             distinct(), 
+           by = "IdComuna")
+
+# Manejar valores infinitos y calcular límites dinámicos
+map_cambio <- map_cambio %>%
+  mutate(
+    Cambio_General_pct = ifelse(is.infinite(Cambio_General_pct), NA, Cambio_General_pct),
+    Cambio_VG_pct = ifelse(is.infinite(Cambio_VG_pct), NA, Cambio_VG_pct)
+  )
+
+# Calcular límites para General
+lim_general_max <- ceiling(max(map_cambio$Cambio_General_pct, na.rm = TRUE))
+lim_general_min <- floor(min(map_cambio$Cambio_General_pct, na.rm = TRUE))
+lim_general <- max(abs(lim_general_min), abs(lim_general_max))
+
+# Calcular límites para VG
+lim_vg_max <- ceiling(max(map_cambio$Cambio_VG_pct, na.rm = TRUE))
+lim_vg_min <- floor(min(map_cambio$Cambio_VG_pct, na.rm = TRUE))
+lim_vg <- max(abs(lim_vg_min), abs(lim_vg_max))
+
+p_cambio1 <- ggplot(map_cambio) + 
+  geom_sf(aes(fill = Cambio_General_pct, geometry = geometry)) +
+  geom_sf_text(aes(label = paste0(round(Cambio_General_pct, 1), "%"), 
+                   geometry = geometry), 
+               color = "white", size = 2.5) +
+  scale_fill_gradient2(
+    low = "red", mid = "white", high = "green",
+    midpoint = 0,
+    name = "Cambio %",
+    limits = c(-lim_general, lim_general),
+    na.value = "grey50"
+  ) +
+  labs(title = "Cambio % en Ingreso General (2017-2024)") +
+  theme_minimal() +
+  theme(axis.title = element_blank())
+
+p_cambio2 <- ggplot(map_cambio) + 
+  geom_sf(aes(fill = Cambio_VG_pct, geometry = geometry)) +
+  geom_sf_text(aes(label = paste0(round(Cambio_VG_pct, 1), "%"), 
+                   geometry = geometry), 
+               color = "white", size = 2.5) +
+  scale_fill_gradient2(
+    low = "red", mid = "white", high = "green",
+    midpoint = 0,
+    name = "Cambio %",
+    limits = c(-lim_vg, lim_vg),
+    na.value = "grey50"
+  ) +
+  labs(title = "Cambio % en Ingreso VG (2017-2024)") +
+  theme_minimal() +
+  theme(axis.title = element_blank())
+
+ggarrange(p_cambio1, p_cambio2, ncol = 2, nrow = 1)
+ggsave("fig2_alternativa1.png", width = 16, height = 10, dpi = 900)
+```
+
+## Figura 2 Alternativa 2: Mapa de Razón VG/General
+
+La Figura 2 Alternativa 2 visualiza la proporción que representan los ingresos con VG respecto al total de ingresos mediante mapas con escala de color continua tipo plasma. En 2017, San Pedro ya mostraba la proporción más alta con aproximadamente 15%, visualizada en color amarillo brillante. Las comunas del sector oriente presentaron consistentemente las proporciones más bajas, inferiores al 1%, mostradas en púrpura oscuro. Para 2024, el mapa revela cambios notables en esta distribución proporcional. La Barnechea emergió con una proporción extremadamente alta, superior al 25%, mostrada en el amarillo más intenso de la escala. San Pedro mantuvo una proporción elevada, mientras que la mayoría de las comunas urbanas consolidadas mantuvieron proporciones entre 1-3%, visualizadas en tonos púrpura a violeta.
+
+```{r fig.height=10, fig.width=16}
+# Razón entre VG y General por comuna
+map_razon <- mapa_comunas %>% 
+  filter(codigo_region == 13) %>% 
+  rename("IdComuna" = codigo_comuna) %>% 
+  mutate(IdComuna = as.integer(IdComuna)) %>%
+  select(IdComuna, geometry)
+
+# Para 2017
+map_razon_2017 <- map_razon %>%
+  left_join(
+    datos %>% 
+      filter(Año == "2017" & Comuna != "Total") %>%
+      mutate(Razon_VG_General = `Total Ingreso VG.` / `Total Ingreso General` * 100),
+    by = "IdComuna"
+  )
+
+# Para 2024
+map_razon_2024 <- map_razon %>%
+  left_join(
+    datos %>% 
+      filter(Año == "2024" & Comuna != "Total") %>%
+      mutate(Razon_VG_General = `Total Ingreso VG.` / `Total Ingreso General` * 100),
+    by = "IdComuna"
+  )
+
+p_razon_2017 <- ggplot(map_razon_2017) + 
+  geom_sf(aes(fill = Razon_VG_General, geometry = geometry)) +
+  geom_sf_label(aes(label = Comuna, geometry = geometry), 
+                color = "black", fill = NA, label.size = 0, size = 2) +
+  scale_fill_viridis_c(
+    name = "% VG/General",
+    option = "plasma"
+  ) +
+  labs(title = "Proporción VG/General - Año 2017") +
+  theme_minimal() +
+  theme(axis.title = element_blank())
+
+p_razon_2024 <- ggplot(map_razon_2024) + 
+  geom_sf(aes(fill = Razon_VG_General, geometry = geometry)) +
+  geom_sf_label(aes(label = Comuna, geometry = geometry), 
+                color = "black", fill = NA, label.size = 0, size = 2) +
+  scale_fill_viridis_c(
+    name = "% VG/General",
+    option = "plasma"
+  ) +
+  labs(title = "Proporción VG/General - Año 2024") +
+  theme_minimal() +
+  theme(axis.title = element_blank())
+
+ggarrange(p_razon_2017, p_razon_2024, ncol = 2, nrow = 1, common.legend = TRUE)
+ggsave("fig2_alternativa2.png", width = 16, height = 10, dpi = 900)
+```
+
+## Figura 2 Alternativa 3: Clustering de Comunas
+
+El análisis de clustering espacial presentado en la Figura 2 Alternativa 3 identificó cuatro grupos de comunas con perfiles epidemiológicos distintivos mediante el algoritmo k-means. El Cluster 1, representado en rojo, agrupa únicamente cinco comunas del sector oriente incluyendo Las Condes, Vitacura y Lo Barnechea. El Cluster 2, mostrado en azul, comprende la mayoría de las comunas periféricas, aproximadamente 20 en total. El Cluster 3, en verde, incluye unas 15 comunas principalmente de los sectores poniente y sur, mientras que el Cluster 4, en púrpura, agrupa 12 comunas centrales y pericentrales. El gráfico de barras complementario revela las características distintivas de cada cluster, mostrando que el Cluster 3 presenta las tasas más elevadas de "Otras Patologías del Embarazo" con valores cercanos a 580 por mil, así como alta prevalencia de Diabetes Gestacional con aproximadamente 350 por mil. En contraste, el Cluster 1 muestra barras consistentemente bajas para todas las condiciones, mientras que el Cluster 4 destaca por valores intermedios pero con alta prevalencia de gestantes ingresadas a ARO, cercana a 280 por mil.
+
+```{r fig.height=10, fig.width=16}
+# Análisis de clustering basado en patrones de ARO
+datos_cluster <- datos %>%
+  filter(Año == "Total" & Comuna != "Total") %>%
+  select(IdComuna, Comuna, starts_with("Tasa"), -contains("(T. ARO")) %>%
+  select(IdComuna, Comuna, contains("Ingreso General (cada 1000)"))
+
+# Matriz para clustering
+matriz_cluster <- datos_cluster %>%
+  select(-IdComuna, -Comuna) %>%
+  as.matrix()
+
+row.names(matriz_cluster) <- datos_cluster$Comuna
+
+# Realizar clustering
+set.seed(123)
+km <- kmeans(matriz_cluster, centers = 4, nstart = 25)
+
+# Añadir clusters al mapa
+map_cluster <- mapa_comunas %>% 
+  filter(codigo_region == 13) %>% 
+  rename("IdComuna" = codigo_comuna) %>% 
+  mutate(IdComuna = as.integer(IdComuna)) %>%
+  select(IdComuna, geometry) %>%
+  left_join(
+    datos_cluster %>%
+      mutate(Cluster = as.factor(km$cluster)),
+    by = "IdComuna"
+  )
+
+p_cluster <- ggplot(map_cluster) + 
+  geom_sf(aes(fill = Cluster, geometry = geometry)) +
+  geom_sf_label(aes(label = Comuna, geometry = geometry), 
+                color = "white", fill = NA, label.size = 0, size = 2) +
+  scale_fill_brewer(
+    palette = "Set1",
+    name = "Cluster"
+  ) +
+  labs(
+    title = "Agrupación de Comunas por Patrones de ARO",
+    subtitle = "Basado en tasas de ingreso general para todas las condiciones ARO"
+  ) +
+  theme_minimal() +
+  theme(axis.title = element_blank())
+
+# Gráfico complementario: características de cada cluster
+datos_cluster_long <- datos_cluster %>%
+  mutate(Cluster = as.factor(km$cluster)) %>%
+  pivot_longer(cols = starts_with("Tasa"),
+               names_to = "ARO",
+               values_to = "Tasa") %>%
+  mutate(ARO = str_remove(ARO, "Tasa "),
+         ARO = str_remove(ARO, " Ingreso General \\(cada 1000\\)"))
+
+p_cluster_char <- datos_cluster_long %>%
+  group_by(Cluster, ARO) %>%
+  summarise(Media = mean(Tasa, na.rm = TRUE)) %>%
+  ggplot(aes(x = ARO, y = Media, fill = Cluster)) +
+  geom_col(position = "dodge") +
+  scale_fill_brewer(palette = "Set1") +
+  labs(
+    title = "Características de cada Cluster",
+    x = "Condición ARO",
+    y = "Tasa Media"
+  ) +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+
+ggarrange(p_cluster, p_cluster_char, ncol = 2, widths = c(1, 1))
+ggsave("fig2_alternativa3.png", width = 16, height = 10, dpi = 900)
+```
+
+## Figura 3: Comparación de tasas entre comunas
+
+La Figura 3 presenta una comparación exhaustiva de las tasas de ingreso ARO entre las 52 comunas de la Región Metropolitana mediante tres paneles de gráficos de dispersión. En el panel izquierdo, que muestra las tasas de ingreso general, San Miguel destaca con el valor más elevado para "Otras Patologías del Embarazo", alcanzando aproximadamente 210 por mil gestantes, representado por un punto rosa en el extremo derecho del gráfico. Esta comuna también presentó valores elevados para múltiples otras condiciones, acumulando la mayor carga total de morbilidad ARO. Independencia mostró una prevalencia excepcional de Cesárea Anterior, con aproximadamente 180 por mil gestantes, el valor más alto observado para esta condición entre todas las comunas. En el extremo opuesto, comunas como Vitacura, Lo Barnechea y Las Condes presentaron consistentemente valores inferiores a 10 por mil para todas las condiciones, con la mayoría de sus puntos concentrados cerca del origen del gráfico.
+
+El panel central, que presenta las tasas de ingreso con VG, revela un patrón marcadamente diferente caracterizado por la escasez de datos, con más del 70% de las posibles combinaciones comuna-condición mostrando valores de cero. El valor más extremo observado fue el de Isla de Maipo para RCIU, que alcanzó 83.2 por mil gestantes, representado por un punto que se extiende hacia el límite derecho del gráfico. Puente Alto presentó un valor excepcional de 97.17 por mil para Hipotiroidismo en población con VG, mientras que San Pedro mostró múltiples condiciones con valores elevados. La distribución espacial de los puntos en este panel es notablemente más dispersa y con grandes espacios vacíos, reflejando la ausencia de casos en muchas comunas.
+
+El panel derecho presenta las razones entre tasas VG y no VG, con una línea de referencia vertical en el valor 1 que indica equidad entre poblaciones. La mayoría de los puntos se concentran entre 0 y 2, indicando que para la mayor parte de las condiciones y comunas, la prevalencia es similar o menor en población con VG. Sin embargo, se observan varios valores extremos que se extienden más allá de 50 en el eje horizontal, particularmente para comunas como Isla de Maipo en RCIU y Puente Alto en varias condiciones. Estos valores extremos típicamente resultan de la combinación de valores muy bajos o cero en el denominador (población general) con presencia de casos en población con VG.
+La visualización utiliza 14 formas diferentes para distinguir las condiciones ARO y 13 colores específicos que se mantienen consistentes a través de todos los gráficos del análisis. Cada punto está acompañado de una etiqueta numérica que muestra el valor exacto redondeado a dos decimales, facilitando la identificación precisa de los valores. Las comunas están ordenadas en el eje vertical, permitiendo seguir horizontalmente el perfil completo de cada comuna a través de todas las condiciones.
+
+```{r fig.height=12, fig.width=12}
+# Filtrar datos con Tasa > 0
+df_fig21b <- datos_ordenados2 %>% 
+  filter(Comuna != "Total", Año == "Total") %>% 
+  select(Año, Comuna, ends_with("Ingreso General (cada 1000)"),
+         -`Tasa Nº de Gestantes Ingresadas ARO. Ingreso General (cada 1000)`) %>%
+  pivot_longer(
+    cols      = ends_with("Ingreso General (cada 1000)"), 
+    names_to  = "ARO",
+    values_to = "Tasa"
+  ) %>%
+  mutate(
+    ARO  = str_remove(ARO, "Tasa "),
+    ARO  = str_remove(ARO, " Ingreso General \\(cada 1000\\)"),
+    ARO  = str_trim(ARO)
+  ) %>%
+  filter(Tasa > 0)
+
+p21b <- ggplot(df_fig21b, aes(x = Tasa, y = Comuna, shape = ARO, color = ARO)) +
+  geom_point(size = 4, alpha = 0.7) +  
+  geom_text(
+    aes(label = round(Tasa, 2)),
+    nudge_x = 0.2, vjust = -0.5, size = 3, show.legend = FALSE
+  ) +
+  labs(
+    x = "Tasa de Ingreso General (cada 1000 gestantes)", 
+    y = "Comuna",
+    color = "Enf. de ARO",
+    shape = "Enf. de ARO"
+  ) +
+  theme_minimal() +
+  theme(
+    legend.position = "right",
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  ) +
+  scale_shape_manual(values = c(
+    "Cesárea Anterior" = 16,      
+    "Diabetes" = 17,             
+    "Diabetes Gestacional" = 15, 
+    "Factores de Riesgo y Condicionantes de Parto Prematuro" = 3, 
+    "Hipertensión Crónica" = 5, 
+    "Hipotiroidismo" = 8,
+    "Malformación Congénita" = 18,
+    "Nº de Gestantes Ingresadas ARO." = 7,
+    "Otras Patologías del Embarazo" = 4,
+    "Preeclampsia (PE)" = 1,
+    "Retardo Crecimiento Intrauterino (RCIU)" = 2,
+    "Sífilis" = 9,
+    "Síndrome Hipertensivo del Embarazo (SHE)" = 6,
+    "VIH" = 11
+  )) +
+  scale_color_manual(values = c(
+    "Cesárea Anterior" = "red",
+    "Diabetes" = "orange",
+    "Diabetes Gestacional" = "gold",
+    "Factores de Riesgo y Condicionantes de Parto Prematuro" = "green",
+    "Hipertensión Crónica" = "blue",
+    "Hipotiroidismo" = "purple",
+    "Malformación Congénita" = "darkgreen",
+    "Nº de Gestantes Ingresadas ARO." = "brown",
+    "Otras Patologías del Embarazo" = "pink",
+    "Preeclampsia (PE)" = "cyan",
+    "Retardo Crecimiento Intrauterino (RCIU)" = "dodgerblue",
+    "Sífilis" = "gray40",
+    "Síndrome Hipertensivo del Embarazo (SHE)" = "tomato",
+    "VIH" = "deeppink"
+  ))
+
+# Segundo gráfico
+df_fig22b <- datos_ordenados2 %>% 
+  filter(Comuna != "Total", Año == "Total") %>% 
+  select(Año, Comuna, ends_with("Ingreso VG. (cada 1000)"),
+         -`Tasa Nº de Gestantes Ingresadas ARO. Ingreso VG. (cada 1000)`) %>%
+  pivot_longer(
+    cols      = ends_with("Ingreso VG. (cada 1000)"), 
+    names_to  = "ARO",
+    values_to = "Tasa"
+  ) %>%
+  mutate(
+    ARO  = str_remove(ARO, "Tasa "),
+    ARO  = str_remove(ARO, " Ingreso VG\\. \\(cada 1000\\)"),
+    ARO  = str_trim(ARO)
+  ) %>%
+  filter(Tasa > 0)
+
+p22b <- ggplot(df_fig22b, aes(x = Tasa, y = Comuna, shape = ARO, color = ARO)) +
+  geom_point(size = 4, alpha = 0.7) +  
+  geom_text(
+    aes(label = round(Tasa, 2)),
+    nudge_x = 0.2, vjust = -0.5, size = 3, show.legend = FALSE
+  ) +
+  labs(
+    x = "Tasa de Ingreso por VG. (cada 1000 gestantes)", 
+    y = "Comuna",
+    color = "Enf. de ARO",
+    shape = "Enf. de ARO"
+  ) +
+  theme_minimal() +
+  theme(
+    legend.position = "right",
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  ) +
+  scale_shape_manual(values = c(
+    "Cesárea Anterior" = 16,      
+    "Diabetes" = 17,             
+    "Diabetes Gestacional" = 15, 
+    "Factores de Riesgo y Condicionantes de Parto Prematuro" = 3, 
+    "Hipertensión Crónica" = 5, 
+    "Hipotiroidismo" = 8,
+    "Malformación Congénita" = 18,
+    "Nº de Gestantes Ingresadas ARO." = 7,
+    "Otras Patologías del Embarazo" = 4,
+    "Preeclampsia (PE)" = 1,
+    "Retardo Crecimiento Intrauterino (RCIU)" = 2,
+    "Sífilis" = 9,
+    "Síndrome Hipertensivo del Embarazo (SHE)" = 6,
+    "VIH" = 11
+  )) +
+  scale_color_manual(values = c(
+    "Cesárea Anterior" = "red",
+    "Diabetes" = "orange",
+    "Diabetes Gestacional" = "gold",
+    "Factores de Riesgo y Condicionantes de Parto Prematuro" = "green",
+    "Hipertensión Crónica" = "blue",
+    "Hipotiroidismo" = "purple",
+    "Malformación Congénita" = "darkgreen",
+    "Nº de Gestantes Ingresadas ARO." = "brown",
+    "Otras Patologías del Embarazo" = "pink",
+    "Preeclampsia (PE)" = "cyan",
+    "Retardo Crecimiento Intrauterino (RCIU)" = "dodgerblue",
+    "Sífilis" = "gray40",
+    "Síndrome Hipertensivo del Embarazo (SHE)" = "tomato",
+    "VIH" = "deeppink"
+  ))
+
+# Tercer gráfico
+df_fig23b <- datos_ordenados2 %>% 
+  filter(Comuna != "Total", Año == "Total") %>% 
+  select(Año, Comuna, starts_with("Razón"),
+         -`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`) %>%
+  pivot_longer(
+    cols      = starts_with("Razón de tasas "),
+    names_to  = "ARO",
+    values_to = "Razón"
+  ) %>%
+  mutate(
+    ARO  = str_remove(ARO, "Razón de tasas "),
+    ARO  = str_remove(ARO, "\\(T\\. con VG\\./T\\. sin VG\\.\\)"),
+    ARO  = str_trim(ARO)
+  ) %>%
+  filter(Razón > 0)
+
+p23b <- ggplot(df_fig23b, aes(x = Razón, y = Comuna, shape = ARO, color = ARO)) +
+  geom_point(size = 4, alpha = 0.7) +  
+  geom_text(
+    aes(label = round(Razón, 2)),
+    nudge_x = 0.2, vjust = -0.5, size = 3, show.legend = FALSE
+  ) +
+  labs(
+    x = "Razón (T. con VG./T. sin VG.)", 
+    y = "Comuna",
+    color = "Tipo de ARO",
+    shape = "Tipo de ARO"
+  ) +
+  theme_minimal() +
+  theme(
+    legend.position = "right",
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  ) +
+  scale_shape_manual(values = c(
+    "Cesárea Anterior" = 16,
+    "Diabetes" = 17,
+    "Diabetes Gestacional" = 15,
+    "Factores de Riesgo y Condicionantes de Parto Prematuro" = 3, 
+    "Hipertensión Crónica" = 5, 
+    "Hipotiroidismo" = 8,
+    "Malformación Congénita" = 18,
+    "Nº de Gestantes Ingresadas ARO." = 7,
+    "Otras Patologías del Embarazo" = 4,
+    "Preeclampsia (PE)" = 1,
+    "Retardo Crecimiento Intrauterino (RCIU)" = 2,
+    "Sífilis" = 9,
+    "Síndrome Hipertensivo del Embarazo (SHE)" = 6,
+    "VIH" = 11
+  )) +
+  scale_color_manual(values = c(
+    "Cesárea Anterior" = "red",
+    "Diabetes" = "orange",
+    "Diabetes Gestacional" = "gold",
+    "Factores de Riesgo y Condicionantes de Parto Prematuro" = "green",
+    "Hipertensión Crónica" = "blue",
+    "Hipotiroidismo" = "purple",
+    "Malformación Congénita" = "darkgreen",
+    "Nº de Gestantes Ingresadas ARO." = "brown",
+    "Otras Patologías del Embarazo" = "pink",
+    "Preeclampsia (PE)" = "cyan",
+    "Retardo Crecimiento Intrauterino (RCIU)" = "dodgerblue",
+    "Sífilis" = "gray40",
+    "Síndrome Hipertensivo del Embarazo (SHE)" = "tomato",
+    "VIH" = "deeppink"
+  ))
+
+ggarrange(
+  p21b, p22b, p23b,
+  ncol = 3,
+  nrow = 1,
+  common.legend = TRUE, 
+  legend = "top"
+)
+
+ggsave("fig3_original.png", width = 12, height = 12, dpi = 900)
+```
+
+## Figura 3 Alternativa 1: Barras Apiladas Horizontales
+
+La Figura 3 Alternativa 1 presenta la composición de las tasas ARO mediante un gráfico de barras horizontales apiladas, donde las 52 comunas están ordenadas descendentemente por su tasa total acumulada. San Miguel encabeza la lista con una barra que se extiende hasta aproximadamente 820 por mil gestantes, dominada visualmente por el segmento amarillo brillante correspondiente a "Otras Patologías del Embarazo" que representa cerca del 40% del total. Le siguen Independencia con aproximadamente 650 por mil y Quinta Normal con 600 por mil. La composición de colores revela patrones distintivos entre comunas: mientras que en las comunas con mayor carga total predominan las "Otras Patologías" y la "Diabetes Gestacional", en las comunas del extremo inferior de la lista, como Las Condes y Vitacura con barras apenas visibles menores a 50 por mil, se observa una mayor proporción relativa de condiciones como Hipotiroidismo, sugiriendo perfiles epidemiológicos diferenciados no solo en magnitud sino también en composición.
+
+```{r fig.height=12, fig.width=14}
+# Alternativa con barras apiladas para ver composición por comuna
+df_barras <- datos_ordenados2 %>% 
+  filter(Comuna != "Total", Año == "Total") %>% 
+  select(Comuna, ends_with("Ingreso General (cada 1000)"),
+         -`Tasa Nº de Gestantes Ingresadas ARO. Ingreso General (cada 1000)`) %>%
+  pivot_longer(
+    cols = ends_with("Ingreso General (cada 1000)"),
+    names_to = "ARO",
+    values_to = "Tasa"
+  ) %>%
+  mutate(
+    ARO = str_remove(ARO, "Tasa "),
+    ARO = str_remove(ARO, " Ingreso General \\(cada 1000\\)"),
+    ARO = str_trim(ARO)
+  ) %>%
+  filter(Tasa > 0)
+
+# Ordenar comunas por tasa total
+orden_comunas <- df_barras %>%
+  group_by(Comuna) %>%
+  summarise(Total = sum(Tasa)) %>%
+  arrange(Total) %>%
+  pull(Comuna)
+
+df_barras$Comuna <- factor(df_barras$Comuna, levels = orden_comunas)
+
+p_barras <- ggplot(df_barras, aes(x = Comuna, y = Tasa, fill = ARO)) +
+  geom_bar(stat = "identity", position = "stack") +
+  coord_flip() +
+  scale_fill_viridis_d(option = "turbo") +
+  labs(
+    title = "Composición de Tasas ARO por Comuna",
+    x = "Comuna",
+    y = "Tasa Acumulada (cada 1000 gestantes)",
+    fill = "Condición ARO"
+  ) +
+  theme_minimal() +
+  theme(legend.position = "right")
+
+print(p_barras)
+ggsave("fig3_alternativa1.png", width = 14, height = 12, dpi = 900)
+```
+
+## Figura 3 Alternativa 2: Análisis de Disparidades
+El análisis de disparidades presentado en la Figura 3 Alternativa 2 muestra el coeficiente de variación para cada condición ARO calculado entre las comunas con datos disponibles. El RCIU presenta la mayor disparidad con un coeficiente de variación del 209.75%, visualizado como el segmento más largo que se extiende hacia la derecha. Este valor extremo indica que la distribución del RCIU entre comunas es altamente heterogénea, con algunas comunas presentando valores muy elevados mientras la mayoría no registra casos. Le sigue la Cesárea Anterior con un CV de 204.1% y los Factores de Riesgo de Parto Prematuro con 173.8%. En el extremo opuesto, el Hipotiroidismo muestra el menor coeficiente de variación con 85.5%, sugiriendo una distribución más homogénea entre comunas. El tamaño de los puntos al final de cada segmento representa la media de la razón para cada condición, mientras que el color indica el número de comunas con datos disponibles, variando desde púrpura oscuro para condiciones con datos en pocas comunas hasta amarillo para aquellas con datos en 20 o más comunas.
+
+```{r fig.height=10, fig.width=14}
+# Calcular coeficiente de variación por ARO entre comunas
+df_disparidad <- datos_ordenados2 %>% 
+  filter(Comuna != "Total", Año == "Total") %>% 
+  select(Comuna, starts_with("Razón"),
+         -`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`) %>%
+  pivot_longer(
+    cols = starts_with("Razón"),
+    names_to = "ARO",
+    values_to = "Razón"
+  ) %>%
+  mutate(
+    ARO = str_remove(ARO, "Razón de tasas "),
+    ARO = str_remove(ARO, "\\(T\\. con VG\\./T\\. sin VG\\.\\)"),
+    ARO = str_trim(ARO)
+  ) %>%
+  filter(Razón > 0) # Solo valores mayores a 0
+
+# Calcular estadísticas por ARO, solo para AROs con suficientes datos
+estadisticas_aro <- df_disparidad %>%
+  group_by(ARO) %>%
+  filter(n() >= 5) %>% # Solo AROs con al menos 5 comunas con datos
+  summarise(
+    n_comunas = n(),
+    Media = mean(Razón, na.rm = TRUE),
+    Mediana = median(Razón, na.rm = TRUE),
+    SD = sd(Razón, na.rm = TRUE),
+    CV = sd(Razón, na.rm = TRUE) / mean(Razón, na.rm = TRUE) * 100,
+    Min = min(Razón, na.rm = TRUE),
+    Max = max(Razón, na.rm = TRUE),
+    Rango = Max - Min,
+    Q1 = quantile(Razón, 0.25, na.rm = TRUE),
+    Q3 = quantile(Razón, 0.75, na.rm = TRUE),
+    IQR = Q3 - Q1
+  ) %>%
+  filter(!is.na(CV) & is.finite(CV)) %>% # Filtrar valores no válidos
+  arrange(desc(CV))
+
+# Visualización mejorada
+p_disparidad <- ggplot(estadisticas_aro, aes(x = reorder(ARO, CV), y = CV)) +
+  geom_segment(aes(xend = ARO, y = 0, yend = CV), color = "gray70", size = 1.2) +
+  geom_point(aes(size = Media, color = n_comunas), alpha = 0.7) +
+  geom_text(aes(label = paste0(round(CV, 1), "%")), hjust = -0.2, size = 3) +
+  coord_flip() +
+  scale_color_viridis_c(name = "N° Comunas\ncon datos") +
+  scale_size_continuous(name = "Razón\nMedia", range = c(3, 10)) +
+  labs(
+    title = "Disparidad entre Comunas por Condición ARO",
+    subtitle = "Mayor coeficiente de variación indica mayor disparidad | Solo AROs con ≥5 comunas con datos",
+    x = "Condición ARO",
+    y = "Coeficiente de Variación (%)"
+  ) +
+  theme_minimal() +
+  theme(
+    panel.grid.major.y = element_blank(),
+    legend.position = "right"
+  )
+
+print(p_disparidad)
+ggsave("fig3_alternativa2.png", width = 14, height = 10, dpi = 900)
+```
+
+## Figura 3 Alternativa 3: Red de Correlaciones
+
+La matriz de correlación entre condiciones ARO, presentada en la Figura 3 Alternativa 3, revela asociaciones importantes entre diferentes condiciones a nivel comunal. La visualización utiliza círculos cuyo tamaño es proporcional a la magnitud de la correlación y cuyo color indica la dirección, con rojo para correlaciones positivas y azul para negativas. Se observan correlaciones positivas fuertes, representadas por círculos rojos grandes, entre Diabetes e Hipertensión Crónica, así como entre Preeclampsia y Síndrome Hipertensivo del Embarazo. El dendrograma superior, resultado del clustering jerárquico, agrupa las condiciones en clusters basados en sus patrones de correlación. Se identifican claramente un grupo de condiciones metabólicas (Diabetes, Hipertensión Crónica, Diabetes Gestacional), un grupo de condiciones hipertensivas del embarazo (Preeclampsia, SHE), y un grupo de condiciones infecciosas (Sífilis, VIH). Las condiciones obstétricas como Cesárea Anterior y Factores de Parto Prematuro forman un cluster separado, mientras que el RCIU y la Malformación Congénita aparecen relativamente aislados en el dendrograma.
+
+```{r fig.height=12, fig.width=12}
+# Matriz de correlación entre AROs
+datos_corr <- datos_ordenados2 %>% 
+  filter(Comuna != "Total", Año == "Total") %>% 
+  select(Comuna, ends_with("Ingreso General (cada 1000)"),
+         -`Tasa Nº de Gestantes Ingresadas ARO. Ingreso General (cada 1000)`)
+
+# Preparar matriz
+matriz_corr <- datos_corr %>%
+  select(-Comuna) %>%
+  mutate(across(everything(), ~replace_na(.x, 0))) %>%
+  rename_all(~str_remove(., "Tasa ")) %>%
+  rename_all(~str_remove(., " Ingreso General \\(cada 1000\\)"))
+
+# Calcular correlación
+cor_matrix <- cor(matriz_corr, use = "complete.obs")
+
+# Visualización con corrplot
+png("fig3_alternativa3.png", width = 12, height = 12, units = "in", res = 900)
+corrplot(cor_matrix, 
+         method = "circle",
+         type = "upper",
+         order = "hclust",
+         tl.col = "black",
+         tl.srt = 45,
+         tl.cex = 0.8,
+         col = colorRampPalette(c("blue", "white", "red"))(100),
+         title = "Correlación entre Condiciones ARO en Comunas",
+         mar = c(0,0,2,0))
+dev.off()
+```
+## Figura 4 Original: análisis temporal por comuna
+
+La Figura 4 presenta la evolución temporal de las razones VG/No VG para cada comuna mediante un diseño de facetas múltiples. Solo se incluyen comunas con al menos 10 puntos de datos y razón máxima superior a cero durante el período. Cada faceta contiene líneas de diferentes colores representando las 13 condiciones ARO, con una línea horizontal roja discontinua en el valor 1 como referencia de equidad. La escala del eje Y es libre para cada comuna, permitiendo visualizar adecuadamente los patrones específicos de cada territorio.
+
+Isla de Maipo presenta el patrón más extremo observado, con una escala Y que se extiende hasta 80 debido al comportamiento del RCIU, que muestra un salto abrupto desde cero hasta aproximadamente 83 entre 2019 y 2020, manteniéndose elevado posteriormente. El resto de las condiciones en esta comuna permanecen cerca de cero durante todo el período. Puente Alto muestra una trayectoria distintiva con incremento sostenido en múltiples condiciones, particularmente Hipotiroidismo que alcanza valores cercanos a 97 hacia el final del período, y un pico notable de SHE en 2020 que alcanza aproximadamente 18. San Miguel presenta un patrón errático sin tendencia clara, con múltiples líneas entrecruzándose y fluctuaciones irregulares, sugiriendo alta variabilidad en los registros o cambios reales en la epidemiología local.
+
+Talagante muestra una evolución favorable con tendencia general descendente en las razones, con la mayoría de las líneas convergiendo hacia valores cercanos a cero al final del período. Recoleta presenta incremento en Cesárea Anterior hasta 2021 seguido de una caída abrupta, mientras otras condiciones permanecen relativamente estables. San Joaquín mantiene valores más estables con la mayoría de las líneas manteniéndose por debajo de la línea de referencia durante todo el período, sugiriendo menor prevalencia en población con VG de manera consistente.
+
+```{r fig.height=10, fig.width=14}
+# Filtrar comunas con datos significativos
+df_fig3 <- datos_ordenados2 %>% 
+  filter(Comuna != "Total", Año != "Total") %>% 
+  select(Año, Comuna, starts_with("Razón"),
+         -`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`) %>%
+  pivot_longer(
+    cols      = starts_with("Razón de tasas "),
+    names_to  = "ARO",
+    values_to = "Razón"
+  ) %>%
+  mutate(
+    ARO  = str_remove(ARO, "Razón de tasas "),
+    ARO  = str_remove(ARO, "\\(T\\. con VG\\./T\\. sin VG\\.\\)"),
+    ARO  = str_trim(ARO)
+  ) %>%
+  filter(Razón > 0) # Solo valores mayores a 0
+
+# Identificar comunas con suficientes datos
+comunas_con_datos <- df_fig3 %>%
+  group_by(Comuna) %>%
+  summarise(
+    n_datos = n(),
+    max_razon = max(Razón, na.rm = TRUE)
+  ) %>%
+  filter(n_datos >= 10 & max_razon > 0) %>% # Al menos 10 puntos de datos
+  pull(Comuna)
+
+# Filtrar solo comunas seleccionadas
+df_fig3_filtrado <- df_fig3 %>%
+  filter(Comuna %in% comunas_con_datos)
+
+p_facet_comuna <- ggplot(
+  df_fig3_filtrado, 
+  aes(
+    x = as.factor(Año), 
+    y = Razón, 
+    color = ARO,
+    group = ARO
+  )
+) +
+  geom_line(size = 0.8, alpha = 0.6) +
+  geom_point(size = 2, alpha = 0.7) +
+  geom_hline(
+    yintercept = 1, 
+    color = "red", 
+    linetype = "dashed", 
+    size = 0.7
+  ) +
+  facet_wrap(~ Comuna, scales = "free_y") +
+  scale_color_manual(values = c(
+    "Cesárea Anterior"                                       = "red",
+    "Diabetes"                                               = "orange",
+    "Diabetes Gestacional"                                   = "gold",
+    "Factores de Riesgo y Condicionantes de Parto Prematuro" = "green",
+    "Hipertensión Crónica"                                   = "blue",
+    "Hipotiroidismo"                                         = "purple",
+    "Malformación Congénita"                                 = "darkgreen",
+    "Otras Patologías del Embarazo"                          = "pink",
+    "Preeclampsia (PE)"                                      = "cyan",
+    "Retardo Crecimiento Intrauterino (RCIU)"                = "dodgerblue",
+    "Sífilis"                                                = "gray40",
+    "Síndrome Hipertensivo del Embarazo (SHE)"               = "tomato",
+    "VIH"                                                    = "deeppink"
+  )) + 
+  labs(
+    title = "Evolución de Razones VG/No VG por Comuna",
+    subtitle = "Solo comunas con al menos 10 datos y razón > 0",
+    x = "Año",
+    y = "Razón (T. con VG./T. sin VG.)",
+    color = "Enf. de ARO."
+  ) +
+  theme_minimal() +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1, size = 7),
+    legend.position = "top",
+    legend.text = element_text(size = 8),
+    strip.text = element_text(size = 9, face = "bold")
+  )
+
+print(p_facet_comuna)
+ggsave("fig4_original.png", width = 14, height = 10, dpi = 900)
+```
+
+## Figura 4 Alternativa 1: Ridge Plot Temporal (Similar)
+
+La Figura 4 Alternativa 1 presenta un ridge plot que muestra la evolución de la distribución completa de razones VG/No VG año por año. Cada "cresta" representa la densidad de valores para un año específico, apiladas verticalmente desde 2017 en la base hasta 2024 en la parte superior. Los años están codificados por color siguiendo un gradiente desde púrpura oscuro para 2017 hasta amarillo para 2024. La distribución de 2017 muestra una forma unimodal fuertemente concentrada cerca de cero, con una mediana aproximada de 0.3 y una cola derecha que se extiende hasta 25. Para 2018 y 2019, las distribuciones mantienen formas similares aunque 2019 muestra mayor concentración en cero.
+El año 2020 marca un cambio dramático en la distribución, desarrollando una clara bimodalidad con un primer modo en cero y un segundo modo emergente alrededor de 2, además de una cola derecha que se extiende hasta 100. Esta bimodalidad sugiere la emergencia de dos grupos distintos de comunas: aquellas que mantienen razones bajas y estables, y aquellas que experimentaron incrementos significativos. Los años 2021 y 2022 muestran un retorno parcial hacia la unimodalidad, aunque con mayor dispersión que los años pre-2020. Para 2023 y 2024, las distribuciones mantienen mayor variabilidad que el período inicial, con 2024 mostrando indicios de bimodalidad suave, sugiriendo que los cambios inducidos en 2020 tuvieron efectos persistentes en la estructura de las disparidades.
+
+```{r fig.height=10, fig.width=12}
+# Ridge plot mostrando distribución de razones por año
+df_ridge <- datos_ordenados2 %>% 
+  filter(Comuna != "Total", Año != "Total") %>% 
+  select(Año, Comuna, starts_with("Razón"),
+         -`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`) %>%
+  pivot_longer(
+    cols = starts_with("Razón"),
+    names_to = "ARO",
+    values_to = "Razón"
+  ) %>%
+  mutate(
+    ARO = str_remove(ARO, "Razón de tasas "),
+    ARO = str_remove(ARO, "\\(T\\. con VG\\./T\\. sin VG\\.\\)"),
+    ARO = str_trim(ARO)
+  ) %>%
+  filter(Razón > 0) # Filtrar solo valores válidos mayores a 0
+
+# Verificar que hay suficientes datos por año
+datos_por_año <- df_ridge %>%
+  group_by(Año) %>%
+  summarise(n = n()) %>%
+  filter(n >= 10) %>%
+  pull(Año)
+
+df_ridge_filtrado <- df_ridge %>%
+  filter(Año %in% datos_por_año)
+
+p_ridge <- ggplot(df_ridge_filtrado, aes(x = Razón, y = Año, fill = Año)) +
+  geom_density_ridges(
+    alpha = 0.6, 
+    scale = 2,
+    rel_min_height = 0.01,
+    quantile_lines = TRUE,
+    quantiles = 2 # Mostrar mediana
+  ) +
+  scale_fill_viridis_d() +
+  labs(
+    title = "Distribución Temporal de Razones VG/No VG",
+    subtitle = "Todas las comunas y condiciones ARO con razón > 0 | Línea vertical = mediana",
+    x = "Razón (T. con VG./T. sin VG.)",
+    y = "Año"
+  ) +
+  theme_minimal() +
+  geom_vline(xintercept = 1, linetype = "dashed", color = "red", alpha = 0.5, size = 1)
+
+print(p_ridge)
+ggsave("fig4_alternativa1.png", width = 12, height = 10, dpi = 900)
+```
+
+## Figura 4 Alternativa 2: Análisis de Velocidad de Cambio
+
+La Figura 4 Alternativa 2 visualiza la velocidad de cambio año a año en las tasas ARO para las 10 comunas con mayor variación absoluta. Cada panel muestra los períodos en el eje vertical y los cambios en el eje horizontal, con segmentos azules representando cambios en población con VG y segmentos rojos para población general. Isla de Maipo destaca con cambios extremos en ambas direcciones, incluyendo un incremento de aproximadamente 300 puntos en población con VG entre 2023-2024 y una disminución de 200 puntos en población general entre 2022-2023, creando un patrón de oscilaciones extremas. Puente Alto muestra un gran cambio negativo en población general de aproximadamente 400 puntos entre 2020-2021, sugiriendo una reorganización significativa o cambio en los criterios de registro.
+Talagante presenta un cambio azul significativo de aproximadamente 250 puntos entre 2019-2020, seguido de un cambio rojo compensatorio entre 2020-2021, sugiriendo un evento transitorio. San Joaquín muestra cambios más moderados pero con un patrón notable de cambio azul significativo entre 2022-2023. Las comunas restantes muestran patrones diversos, desde cambios balanceados en San Miguel hasta incrementos consistentes en Melipilla, donde todos los cambios aparecen del mismo lado del cero.
+```{r fig.height=10, fig.width=14}
+# Calcular tasas de cambio año a año
+df_velocidad <- datos_ordenados2 %>% 
+  filter(Comuna != "Total", Año != "Total") %>% 
+  select(Año, Comuna, `Tasa de gestantes de ARO con VG. (cada 1000)`,
+         `Tasa de gestantes de ARO sin VG. (cada 1000)`) %>%
+  filter(`Tasa de gestantes de ARO con VG. (cada 1000)` > 0 | 
+         `Tasa de gestantes de ARO sin VG. (cada 1000)` > 0) %>% # Filtrar comunas con datos
+  arrange(Comuna, Año) %>%
+  group_by(Comuna) %>%
+  mutate(
+    Cambio_VG = `Tasa de gestantes de ARO con VG. (cada 1000)` - 
+                lag(`Tasa de gestantes de ARO con VG. (cada 1000)`),
+    Cambio_NoVG = `Tasa de gestantes de ARO sin VG. (cada 1000)` - 
+                  lag(`Tasa de gestantes de ARO sin VG. (cada 1000)`),
+    Año_periodo = paste(lag(Año), Año, sep = "-")
+  ) %>%
+  filter(!is.na(Cambio_VG) | !is.na(Cambio_NoVG))
+
+# Top 10 comunas con mayor cambio absoluto
+top_comunas_cambio <- df_velocidad %>%
+  group_by(Comuna) %>%
+  summarise(
+    Cambio_total_VG = sum(abs(Cambio_VG), na.rm = TRUE),
+    Cambio_total_NoVG = sum(abs(Cambio_NoVG), na.rm = TRUE),
+    Cambio_total = Cambio_total_VG + Cambio_total_NoVG
+  ) %>%
+  filter(Cambio_total > 0) %>% # Solo comunas con cambios
+  arrange(desc(Cambio_total)) %>%
+  slice_head(n = 10) %>%
+  pull(Comuna)
+
+df_velocidad_top <- df_velocidad %>%
+  filter(Comuna %in% top_comunas_cambio)
+
+p_velocidad <- ggplot(df_velocidad_top, aes(x = Año_periodo)) +
+  geom_segment(aes(y = 0, yend = Cambio_VG, xend = Año_periodo), 
+               color = "blue", alpha = 0.7, size = 1) +
+  geom_point(aes(y = Cambio_VG), color = "blue", size = 3) +
+  geom_segment(aes(y = 0, yend = Cambio_NoVG, xend = Año_periodo), 
+               color = "red", alpha = 0.7, size = 1) +
+  geom_point(aes(y = Cambio_NoVG), color = "red", size = 3) +
+  facet_wrap(~ Comuna, scales = "free_y", ncol = 5) +
+  coord_flip() +
+  labs(
+    title = "Velocidad de Cambio en Tasas ARO",
+    subtitle = "Azul: Con VG | Rojo: Sin VG | Top 10 comunas con mayor variación absoluta",
+    x = "Periodo",
+    y = "Cambio en Tasa (por 1000)"
+  ) +
+  theme_minimal() +
+  geom_hline(yintercept = 0, linetype = "dashed", alpha = 0.3)
+
+print(p_velocidad)
+ggsave("fig4_alternativa2.png", width = 14, height = 10, dpi = 900)
+```
+
+## Figura 4 Alternativa 3: Matriz de Trayectorias
+
+Finalmente, la Figura 4 Alternativa 3 presenta una matriz de trayectorias mediante un mapa de calor donde las comunas (filas) están ordenadas por su cambio total entre 2017 y 2024, y los años forman las columnas. Los valores de las razones VG/No VG están representados mediante una escala de color divergente desde azul (valores bajos) pasando por blanco (valor 1) hasta rojo (valores altos), con los valores numéricos mostrados en cada celda. María Pinto encabeza la matriz con un patrón de mejora progresiva, mostrando valores rojos (9.5) en 2018 que gradualmente transicionan hacia azul claro (0.3) en 2024. Puente Alto destaca con el valor más intenso de toda la matriz, un rojo brillante correspondiente a 18.0 en 2020, rodeado de valores mucho menores, sugiriendo un evento puntual extremo. La mayoría de las comunas en la parte inferior de la matriz muestran filas predominantemente azules, indicando razones consistentemente bajas a lo largo del período. Las celdas grises dispersas en la matriz indican años sin datos disponibles para combinaciones específicas de comuna y año.
+```{r fig.height=12, fig.width=14}
+# Clasificar trayectorias de comunas - filtrar solo comunas con razón > 0
+df_trayectorias <- datos_ordenados2 %>% 
+  filter(Comuna != "Total", Año != "Total") %>% 
+  select(Año, Comuna, `Razón de tasas (T. ARO con VG./T. ARO sin VG.)`) %>%
+  filter(`Razón de tasas (T. ARO con VG./T. ARO sin VG.)` > 0) %>% # Solo razones > 0
+  arrange(Comuna, Año) %>%
+  group_by(Comuna) %>%
+  mutate(
+    n_anos = n(), # Contar años con datos
+    Tendencia = ifelse(
+      last(`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`) > 
+      first(`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`),
+      "Aumentando", "Disminuyendo"
+    ),
+    Cambio_total = last(`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`) - 
+                   first(`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`)
+  ) %>%
+  filter(n_anos >= 3) # Solo comunas con al menos 3 años de datos
+
+# Matriz de calor con trayectorias
+matriz_trayectorias <- df_trayectorias %>%
+  select(Año, Comuna, `Razón de tasas (T. ARO con VG./T. ARO sin VG.)`) %>%
+  pivot_wider(names_from = Año, 
+              values_from = `Razón de tasas (T. ARO con VG./T. ARO sin VG.)`)
+
+# Ordenar por cambio total
+orden_comunas_tray <- df_trayectorias %>%
+  select(Comuna, Cambio_total) %>%
+  distinct() %>%
+  arrange(desc(Cambio_total)) %>%
+  pull(Comuna)
+
+df_trayectorias$Comuna <- factor(df_trayectorias$Comuna, levels = orden_comunas_tray)
+
+# Calcular límites apropiados basados en los datos reales
+max_val <- ceiling(max(df_trayectorias$`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`, na.rm = TRUE))
+min_val <- 0
+
+p_trayectorias <- ggplot(df_trayectorias, 
+                         aes(x = Año, 
+                             y = Comuna, 
+                             fill = `Razón de tasas (T. ARO con VG./T. ARO sin VG.)`)) +
+  geom_tile(color = "white", size = 0.5) +
+  geom_text(aes(label = round(`Razón de tasas (T. ARO con VG./T. ARO sin VG.)`, 1)), 
+            size = 2.5) +
+  scale_fill_gradient2(
+    low = "blue", 
+    mid = "white", 
+    high = "red",
+    midpoint = 1,
+    name = "Razón",
+    limits = c(min_val, max_val),
+    oob = scales::squish # Comprimir valores fuera de rango si los hubiera
+  ) +
+  labs(
+    title = "Matriz de Trayectorias: Evolución de Razón VG/No VG",
+    subtitle = "Solo comunas con razón > 0 y al menos 3 años de datos | Ordenado por cambio total",
+    x = "Año",
+    y = "Comuna"
+  ) +
+  theme_minimal() +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    axis.text.y = element_text(size = 8),
+    panel.grid = element_blank()
+  )
+
+print(p_trayectorias)
+ggsave("fig4_alternativa3.png", width = 14, height = 12, dpi = 900)
+```
+
+
