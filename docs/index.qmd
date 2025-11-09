@@ -1069,6 +1069,347 @@ if(nrow(datos_anuales_combinados) > 0) {
 }
 ```
 
+# Mapas de la Región Metropolitana
+
+```{r mapas_rm, fig.height=10, fig.width=12, warning=FALSE, message=FALSE}
+# Cargar librerías necesarias para mapas
+if(!require(chilemapas)){
+  install.packages("chilemapas")
+  library(chilemapas)
+}
+if(!require(sf)){
+  install.packages("sf")
+  library(sf)
+}
+
+if(nrow(datos_comunales_combinados) > 0) {
+  
+  # PASO 1: Cargar y preparar el mapa base
+  # CORRECCIÓN CLAVE: mapa_comunas necesita ser convertido a sf
+  mapa_rm <- mapa_comunas %>% 
+    filter(codigo_region == "13")
+  
+  # CONVERTIR A SF - ESTE ES EL PASO CRÍTICO
+  if(!"sf" %in% class(mapa_rm)) {
+    mapa_rm <- st_as_sf(mapa_rm)
+  }
+  
+  # Convertir codigo_comuna a character
+  mapa_rm <- mapa_rm %>%
+    mutate(codigo_comuna = as.character(codigo_comuna))
+  
+  # AGREGAR NOMBRES DE COMUNAS SI NO EXISTEN
+  if(!"nombre_comuna" %in% names(mapa_rm)) {
+    # Crear vector de nombres de comunas
+    nombres_comunas_vector <- c(
+      "13101" = "Santiago", "13102" = "Cerrillos", "13103" = "Cerro Navia", 
+      "13104" = "Conchalí", "13105" = "El Bosque", "13106" = "Estación Central",
+      "13107" = "Huechuraba", "13108" = "Independencia", "13109" = "La Cisterna",
+      "13110" = "La Florida", "13111" = "La Granja", "13112" = "La Pintana",
+      "13113" = "La Reina", "13114" = "Las Condes", "13115" = "Lo Barnechea",
+      "13116" = "Lo Espejo", "13117" = "Lo Prado", "13118" = "Macul",
+      "13119" = "Maipú", "13120" = "Ñuñoa", "13121" = "Pedro Aguirre Cerda",
+      "13122" = "Peñalolén", "13123" = "Providencia", "13124" = "Pudahuel",
+      "13125" = "Quilicura", "13126" = "Quinta Normal", "13127" = "Recoleta",
+      "13128" = "Renca", "13129" = "San Joaquín", "13130" = "San Miguel",
+      "13131" = "San Ramón", "13132" = "Vitacura", "13201" = "Puente Alto",
+      "13202" = "Pirque", "13203" = "San José de Maipo", "13301" = "Colina",
+      "13302" = "Lampa", "13303" = "Tiltil", "13401" = "San Bernardo",
+      "13402" = "Buin", "13403" = "Calera de Tango", "13404" = "Paine",
+      "13501" = "Melipilla", "13502" = "Alhué", "13503" = "Curacaví",
+      "13504" = "María Pinto", "13505" = "San Pedro", "13601" = "Talagante",
+      "13602" = "El Monte", "13603" = "Isla de Maipo", "13604" = "Padre Hurtado",
+      "13605" = "Peñaflor"
+    )
+    
+    mapa_rm$nombre_comuna <- nombres_comunas_vector[mapa_rm$codigo_comuna]
+  }
+  
+  # PASO 2: PREPARAR DATOS PARA MAPAS
+  
+  # Total de test aplicados por comuna (acumulado todos los años)
+  datos_total_test <- datos_comunales_combinados %>%
+    mutate(codigo_comuna = as.character(IdComuna)) %>%
+    group_by(codigo_comuna) %>%
+    summarise(
+      Total_Test = sum(Total_Aplicaciones, na.rm = TRUE),
+      .groups = 'drop'
+    ) %>%
+    as.data.frame()
+  
+  # Porcentaje de alteraciones por tipo de evaluación
+  datos_alteraciones <- datos_comunales_combinados %>%
+    mutate(codigo_comuna = as.character(IdComuna)) %>%
+    group_by(codigo_comuna, CodigoPrestacion) %>%
+    summarise(
+      Total_Evaluaciones = sum(Total_Aplicaciones, na.rm = TRUE),
+      Total_Alterados = sum(Total_Alterado, na.rm = TRUE),
+      Porcentaje_Alterado = round(100 * Total_Alterados / 
+                                  ifelse(Total_Evaluaciones > 0, Total_Evaluaciones, NA), 2),
+      .groups = 'drop'
+    )
+  
+  # Separar por código
+  datos_gestantes <- datos_alteraciones %>% 
+    filter(CodigoPrestacion == "03500160") %>%
+    select(codigo_comuna, Porcentaje_Gestantes = Porcentaje_Alterado) %>%
+    as.data.frame()
+  
+  datos_reevaluacion <- datos_alteraciones %>% 
+    filter(CodigoPrestacion == "03500170") %>%
+    select(codigo_comuna, Porcentaje_Reevaluacion = Porcentaje_Alterado) %>%
+    as.data.frame()
+  
+  datos_postparto2m <- datos_alteraciones %>% 
+    filter(CodigoPrestacion == "03500200") %>%
+    select(codigo_comuna, Porcentaje_PostParto2m = Porcentaje_Alterado) %>%
+    as.data.frame()
+  
+  datos_postparto6m <- datos_alteraciones %>% 
+    filter(CodigoPrestacion == "03500210") %>%
+    select(codigo_comuna, Porcentaje_PostParto6m = Porcentaje_Alterado) %>%
+    as.data.frame()
+  
+  # PASO 3: REALIZAR JOINS - left_join funciona perfectamente con sf
+  mapa_datos <- mapa_rm %>%
+    left_join(datos_total_test, by = "codigo_comuna") %>%
+    left_join(datos_gestantes, by = "codigo_comuna") %>%
+    left_join(datos_reevaluacion, by = "codigo_comuna") %>%
+    left_join(datos_postparto2m, by = "codigo_comuna") %>%
+    left_join(datos_postparto6m, by = "codigo_comuna")
+  
+  # PASO 4: CREAR MAPAS
+  
+  # Mapa 1: Total de test aplicados
+  mapa1 <- ggplot(mapa_datos) +
+    geom_sf(aes(fill = Total_Test), color = "white", size = 0.2) +
+    scale_fill_gradient2(
+      low = "#f7fbff",
+      mid = "#6baed6",
+      high = "#08519c",
+      midpoint = median(mapa_datos$Total_Test, na.rm = TRUE),
+      name = "Total\nEvaluaciones",
+      labels = scales::comma,
+      na.value = "gray90"
+    ) +
+    theme_minimal() +
+    theme(
+      axis.text = element_blank(),
+      axis.ticks = element_blank(),
+      panel.grid = element_blank(),
+      plot.title = element_text(face = "bold", size = 14, hjust = 0.5),
+      legend.position = "right"
+    ) +
+    labs(
+      title = "Total de Evaluaciones Aplicadas por Comuna (2017-2024)",
+      subtitle = "Región Metropolitana"
+    )
+  
+  print(mapa1)
+  
+  # Mapa 2: Porcentaje alteraciones en gestantes
+  mapa2 <- ggplot(mapa_datos) +
+    geom_sf(aes(fill = Porcentaje_Gestantes), color = "white", size = 0.2) +
+    scale_fill_gradient2(
+      low = "#2c7fb8",
+      mid = "#7fcdbb",
+      high = "#d7301f",
+      midpoint = median(mapa_datos$Porcentaje_Gestantes, na.rm = TRUE),
+      name = "% Alterado",
+      na.value = "gray90"
+    ) +
+    theme_minimal() +
+    theme(
+      axis.text = element_blank(),
+      axis.ticks = element_blank(),
+      panel.grid = element_blank(),
+      plot.title = element_text(face = "bold", size = 14, hjust = 0.5),
+      legend.position = "right"
+    ) +
+    labs(
+      title = "Porcentaje de Alteraciones en Gestantes (Primera Evaluación)",
+      subtitle = "Punto de corte: ≥13 puntos"
+    )
+  
+  print(mapa2)
+  
+  # Mapa 3: Porcentaje alteraciones en reevaluación
+  mapa3 <- ggplot(mapa_datos) +
+    geom_sf(aes(fill = Porcentaje_Reevaluacion), color = "white", size = 0.2) +
+    scale_fill_gradient2(
+      low = "#2c7fb8",
+      mid = "#7fcdbb",
+      high = "#d7301f",
+      midpoint = median(mapa_datos$Porcentaje_Reevaluacion, na.rm = TRUE),
+      name = "% Alterado",
+      na.value = "gray90"
+    ) +
+    theme_minimal() +
+    theme(
+      axis.text = element_blank(),
+      axis.ticks = element_blank(),
+      panel.grid = element_blank(),
+      plot.title = element_text(face = "bold", size = 14, hjust = 0.5),
+      legend.position = "right"
+    ) +
+    labs(
+      title = "Porcentaje de Alteraciones en Reevaluación de Gestantes",
+      subtitle = "Punto de corte: ≥13 puntos"
+    )
+  
+  print(mapa3)
+  
+  # Mapa 4: Porcentaje alteraciones post parto 2 meses
+  mapa4 <- ggplot(mapa_datos) +
+    geom_sf(aes(fill = Porcentaje_PostParto2m), color = "white", size = 0.2) +
+    scale_fill_gradient2(
+      low = "#2c7fb8",
+      mid = "#7fcdbb",
+      high = "#d7301f",
+      midpoint = median(mapa_datos$Porcentaje_PostParto2m, na.rm = TRUE),
+      name = "% Alterado",
+      na.value = "gray90"
+    ) +
+    theme_minimal() +
+    theme(
+      axis.text = element_blank(),
+      axis.ticks = element_blank(),
+      panel.grid = element_blank(),
+      plot.title = element_text(face = "bold", size = 14, hjust = 0.5),
+      legend.position = "right"
+    ) +
+    labs(
+      title = "Porcentaje de Alteraciones Post Parto (2 meses)",
+      subtitle = "Punto de corte: ≥10 puntos"
+    )
+  
+  print(mapa4)
+  
+  # Mapa 5: Porcentaje alteraciones post parto 6 meses
+  mapa5 <- ggplot(mapa_datos) +
+    geom_sf(aes(fill = Porcentaje_PostParto6m), color = "white", size = 0.2) +
+    scale_fill_gradient2(
+      low = "#2c7fb8",
+      mid = "#7fcdbb",
+      high = "#d7301f",
+      midpoint = median(mapa_datos$Porcentaje_PostParto6m, na.rm = TRUE),
+      name = "% Alterado",
+      na.value = "gray90"
+    ) +
+    theme_minimal() +
+    theme(
+      axis.text = element_blank(),
+      axis.ticks = element_blank(),
+      panel.grid = element_blank(),
+      plot.title = element_text(face = "bold", size = 14, hjust = 0.5),
+      legend.position = "right"
+    ) +
+    labs(
+      title = "Porcentaje de Alteraciones Post Parto (6 meses)",
+      subtitle = "Punto de corte: ≥10 puntos"
+    )
+  
+  print(mapa5)
+  
+  # Guardar todos los mapas
+  ggsave("mapa_total_evaluaciones_rm.png", plot = mapa1, width = 12, height = 10, dpi = 300)
+  ggsave("mapa_alteraciones_gestantes.png", plot = mapa2, width = 12, height = 10, dpi = 300)
+  ggsave("mapa_alteraciones_reevaluacion.png", plot = mapa3, width = 12, height = 10, dpi = 300)
+  ggsave("mapa_alteraciones_postparto_2m.png", plot = mapa4, width = 12, height = 10, dpi = 300)
+  ggsave("mapa_alteraciones_postparto_6m.png", plot = mapa5, width = 12, height = 10, dpi = 300)
+  
+  # Crear tabla resumen de los datos del mapa
+  tabla_resumen_mapas <- mapa_datos %>%
+    st_drop_geometry() %>%
+    select(codigo_comuna, 
+           nombre_comuna,
+           Total_Evaluaciones = Total_Test,
+           `% Alt. Gestantes` = Porcentaje_Gestantes,
+           `% Alt. Reevaluación` = Porcentaje_Reevaluacion,
+           `% Alt. Post Parto 2m` = Porcentaje_PostParto2m,
+           `% Alt. Post Parto 6m` = Porcentaje_PostParto6m) %>%
+    filter(!is.na(nombre_comuna)) %>%
+    select(-codigo_comuna) %>%  # Quitar código después de filtrar
+    rename(Comuna = nombre_comuna) %>%  # Renombrar para la tabla final
+    arrange(desc(Total_Evaluaciones))
+  
+  # Mostrar tabla resumen con DT
+  tabla_dt <- DT::datatable(
+    tabla_resumen_mapas,
+    caption = "Resumen de Indicadores por Comuna - Datos de los Mapas",
+    extensions = c("Buttons"),
+    options = list(
+      dom = 'Bfrtip',
+      buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+      scrollX = TRUE,
+      pageLength = 52
+    )
+  ) %>%
+    formatRound(columns = c("% Alt. Gestantes", "% Alt. Reevaluación", 
+                           "% Alt. Post Parto 2m", "% Alt. Post Parto 6m"), 
+                digits = 2) %>%
+    formatStyle(
+      columns = "Total_Evaluaciones",
+      background = styleColorBar(tabla_resumen_mapas$Total_Evaluaciones, '#3498db'),
+      backgroundSize = '100% 90%',
+      backgroundRepeat = 'no-repeat',
+      backgroundPosition = 'center'
+    )
+  
+  print(tabla_dt)
+  
+  # Crear mapa combinado con facets para comparación
+  # Asegurarse de que nombre_comuna existe antes de usarlo
+  mapa_datos_long <- mapa_datos %>%
+    select(codigo_comuna, nombre_comuna, geometry,
+           `Gestantes` = Porcentaje_Gestantes,
+           `Reevaluación` = Porcentaje_Reevaluacion,
+           `Post Parto 2m` = Porcentaje_PostParto2m,
+           `Post Parto 6m` = Porcentaje_PostParto6m) %>%
+    pivot_longer(cols = c(`Gestantes`, `Reevaluación`, `Post Parto 2m`, `Post Parto 6m`),
+                names_to = "Tipo_Evaluacion",
+                values_to = "Porcentaje_Alterado")
+  
+  # Mapa comparativo con facets
+  mapa_comparativo <- ggplot(mapa_datos_long) +
+    geom_sf(aes(fill = Porcentaje_Alterado), color = "white", size = 0.1) +
+    scale_fill_gradient2(
+      low = "#2c7fb8",
+      mid = "#7fcdbb",
+      high = "#d7301f",
+      midpoint = 15,
+      name = "% Alterado",
+      na.value = "gray90"
+    ) +
+    facet_wrap(~ Tipo_Evaluacion, ncol = 2) +
+    theme_minimal() +
+    theme(
+      axis.text = element_blank(),
+      axis.ticks = element_blank(),
+      panel.grid = element_blank(),
+      plot.title = element_text(face = "bold", size = 14, hjust = 0.5),
+      strip.text = element_text(face = "bold", size = 10),
+      legend.position = "bottom"
+    ) +
+    labs(
+      title = "Comparación de Porcentajes de Alteración por Tipo de Evaluación",
+      subtitle = "Región Metropolitana (2017-2024)"
+    )
+  
+  print(mapa_comparativo)
+  
+  # Guardar mapa comparativo
+  ggsave("mapa_comparativo_alteraciones.png", 
+         plot = mapa_comparativo, 
+         width = 14, 
+         height = 12, 
+         dpi = 300)
+  
+  # Mensaje de éxito
+  cat("\n✓ Todos los mapas se han generado exitosamente\n")
+}
+```
+
 # Notas Metodológicas
 
 - **Fuente de Datos**: Registro Estadístico Mensual (REM) Serie A, DEIS-MINSAL
