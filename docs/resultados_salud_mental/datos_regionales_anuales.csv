@@ -1,0 +1,33 @@
+"Año","CodigoPrestacion","Concepto","Tipo_Evaluacion","Total_Aplicaciones","Total_Alterado","Total_Derivados","Porcentaje_Alterado","Porcentaje_Derivado","Punto_Corte","Col01","Col02","Col03","Col04"
+"2017","03500160","Evaluación a Gestantes (Primera evaluación 2° control prenatal)","Gestantes",46186,6662,0,14.42,0,13,46186,0,6662,0
+"2017","03500170","Reevaluación Gestantes (con puntaje elevado en primera evaluación)","Gestantes",2627,683,0,26,0,13,2627,0,683,0
+"2017","03500200","Evaluación post parto/síntomas depresión (2 meses)","Puérperas",40143,6400,0,15.94,0,10,40143,6400,0,0
+"2017","03500210","Evaluación post parto/síntomas depresión (6 meses)","Puérperas",35053,6409,0,18.28,0,10,35053,6409,0,0
+"2018","03500160","Evaluación a Gestantes (Primera evaluación 2° control prenatal)","Gestantes",49083,6277,0,12.79,0,13,49083,0,6277,0
+"2018","03500170","Reevaluación Gestantes (con puntaje elevado en primera evaluación)","Gestantes",2673,600,0,22.45,0,13,2673,0,600,0
+"2018","03500200","Evaluación post parto/síntomas depresión (2 meses)","Puérperas",43964,6524,0,14.84,0,10,43964,6524,0,0
+"2018","03500210","Evaluación post parto/síntomas depresión (6 meses)","Puérperas",38459,6747,0,17.54,0,10,38459,6747,0,0
+"2019","03500160","Evaluación a Gestantes (Primera evaluación 2° control prenatal)","Gestantes",45672,5677,0,12.43,0,13,45672,0,5677,0
+"2019","03500170","Reevaluación Gestantes (con puntaje elevado en primera evaluación)","Gestantes",2239,510,0,22.78,0,13,2239,0,510,0
+"2019","03500200","Evaluación post parto/síntomas depresión (2 meses)","Puérperas",41583,6369,0,15.32,0,10,41583,6369,0,0
+"2019","03500210","Evaluación post parto/síntomas depresión (6 meses)","Puérperas",37975,6833,0,17.99,0,10,37975,6833,0,0
+"2020","03500160","Evaluación a Gestantes (Primera evaluación 2° control prenatal)","Gestantes",36059,3883,2606,10.77,7.23,13,36059,0,3883,2606
+"2020","03500170","Reevaluación Gestantes (con puntaje elevado en primera evaluación)","Gestantes",1572,286,181,18.19,11.51,13,1572,0,286,181
+"2020","03500200","Evaluación post parto/síntomas depresión (2 meses)","Puérperas",22864,3121,957,13.65,4.19,10,22864,3121,0,957
+"2020","03500210","Evaluación post parto/síntomas depresión (6 meses)","Puérperas",20143,3238,985,16.08,4.89,10,20143,3238,0,985
+"2021","03500160","Evaluación a Gestantes (Primera evaluación 2° control prenatal)","Gestantes",38621,4114,3419,10.65,8.85,13,38621,0,4114,3419
+"2021","03500170","Reevaluación Gestantes (con puntaje elevado en primera evaluación)","Gestantes",1478,295,231,19.96,15.63,13,1478,0,295,231
+"2021","03500200","Evaluación post parto/síntomas depresión (2 meses)","Puérperas",27373,3876,1699,14.16,6.21,10,27373,3876,0,1699
+"2021","03500210","Evaluación post parto/síntomas depresión (6 meses)","Puérperas",23566,3612,1586,15.33,6.73,10,23566,3612,0,1586
+"2022","03500160","Evaluación a Gestantes (Primera evaluación 2° control prenatal)","Gestantes",41098,4898,4151,11.92,10.1,13,41098,0,4898,4151
+"2022","03500170","Reevaluación Gestantes (con puntaje elevado en primera evaluación)","Gestantes",1785,378,280,21.18,15.69,13,1785,0,378,280
+"2022","03500200","Evaluación post parto/síntomas depresión (2 meses)","Puérperas",34453,5484,2880,15.92,8.36,10,34453,5484,0,2880
+"2022","03500210","Evaluación post parto/síntomas depresión (6 meses)","Puérperas",31218,5800,3133,18.58,10.04,10,31218,5800,0,3133
+"2023","03500160","Evaluación a Gestantes (Primera evaluación 2° control prenatal)","Gestantes",37379,4748,4363,12.7,11.67,13,37379,0,4748,4363
+"2023","03500170","Reevaluación Gestantes (con puntaje elevado en primera evaluación)","Gestantes",1857,386,322,20.79,17.34,13,1857,0,386,322
+"2023","03500200","Evaluación post parto/síntomas depresión (2 meses)","Puérperas",35881,6477,4126,18.05,11.5,10,35881,6477,0,4126
+"2023","03500210","Evaluación post parto/síntomas depresión (6 meses)","Puérperas",33563,7144,4504,21.29,13.42,10,33563,7144,0,4504
+"2024","03500160","Evaluación a Gestantes (Primera evaluación 2° control prenatal)","Gestantes",34644,4384,3893,12.65,11.24,13,34644,0,4384,3893
+"2024","03500170","Reevaluación Gestantes (con puntaje elevado en primera evaluación)","Gestantes",1691,368,309,21.76,18.27,13,1691,0,368,309
+"2024","03500200","Evaluación post parto/síntomas depresión (2 meses)","Puérperas",31803,5711,3723,17.96,11.71,10,31803,5711,0,3723
+"2024","03500210","Evaluación post parto/síntomas depresión (6 meses)","Puérperas",30138,6659,4276,22.1,14.19,10,30138,6659,0,4276

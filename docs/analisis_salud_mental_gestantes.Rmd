@@ -1,0 +1,712 @@
+---
+title: "Análisis de Evaluación Psicológica de Gestantes - Región Metropolitana"
+subtitle: "Registro Estadístico Mensual (REM) - Serie A"
+author: "Análisis de Datos de Salud Mental"
+date: "`r format(Sys.Date(), '%d de %B del %Y')`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    toc_depth: 3
+    number_sections: true
+    code_folding: hide
+    theme: cosmo
+    highlight: tango
+    fig_caption: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = TRUE,
+  warning = FALSE,
+  message = FALSE,
+  fig.width = 12,
+  fig.height = 8,
+  cache = FALSE
+)
+
+# Configuración para manejar archivos grandes
+Sys.setenv("VROOM_CONNECTION_SIZE" = 100000000000)
+options(scipen = 999)
+```
+
+# Configuración Inicial
+
+```{r librerias}
+# Función para instalar y cargar paquetes
+install_and_load_packages <- function(packages) {
+  for (package in packages) {
+    if (!require(package, character.only = TRUE)) {
+      install.packages(package, repos = "http://cran.r-project.org")
+      library(package, character.only = TRUE)
+    }
+  }
+}
+
+# Paquetes necesarios
+necessary_packages <- c(
+  "tidyverse", "data.table", "DT", "knitr", "kableExtra",
+  "plotly", "ggplot2", "scales", "viridis", "stringr",
+  "lubridate", "janitor", "readxl", "writexl"
+)
+
+install_and_load_packages(necessary_packages)
+```
+
+# Carga y Procesamiento de Datos
+
+```{r carga_datos}
+# Definir la ruta de datos
+data_path <- paste0(gsub("/docs", "", getwd()), "/data/")
+
+# Listar archivos REM Serie A disponibles
+file_paths <- list.files(
+  path = data_path,
+  pattern = "SerieA_.*\\.(txt|csv|CSV)$",
+  full.names = TRUE,
+  recursive = TRUE
+)
+
+# Cargar todos los archivos disponibles
+lista_datos <- lapply(file_paths, function(file) {
+  # Determinar encoding según el año
+  encoding <- ifelse(grepl("2024", file), "Latin-1", "UTF-8")
+  
+  # Leer el archivo
+  dt <- fread(
+    file, 
+    sep = ";", 
+    encoding = encoding,
+    dec = ",",
+    stringsAsFactors = FALSE,
+    na.strings = c("", "NA", "-", ".")
+  )
+  
+  # Limpiar nombres de columnas
+  setnames(dt, names(dt), gsub("\\s+", "", names(dt)))
+  
+  return(dt)
+})
+
+# Asignar nombres según el año del archivo
+names(lista_datos) <- gsub(".*_(\\d{4}).*", "\\1", basename(file_paths))
+
+# Filtrar por Región Metropolitana (código 13)
+lista_datos_rm <- lapply(lista_datos, function(dt) {
+  dt[grepl("^13", as.character(IdComuna))]
+})
+
+print(paste("Archivos cargados:", paste(names(lista_datos_rm), collapse = ", ")))
+```
+
+```{r definir_codigos}
+# Códigos de evaluación psicológica según el concepto
+codigos_salud_mental <- list(
+  "03500160" = "Evaluación a Gestantes (Primera evaluación 2° control prenatal)",
+  "03500170" = "Reevaluación gestantes (con puntaje elevado en primera evaluación)",
+  "03500200" = "Evaluación post parto/síntomas depresión (2 meses)",
+  "03500210" = "Evaluación post parto/síntomas depresión (6 meses)"
+)
+
+# Grupos etarios según columnas
+grupos_etarios <- list(
+  "COL01" = "10 o más años. Resultado normal",
+  "COL02" = "10 o más años. Resultado alterado",
+  "COL03" = "13 años o más. Resultado normal", 
+  "COL04" = "13 años o más. Resultado alterado"
+)
+```
+
+# Procesamiento por Año
+
+```{r procesar_anual}
+# Función para procesar datos anuales
+procesar_datos_anual <- function(dt, año) {
+  
+  # Filtrar por códigos de salud mental
+  dt_filtered <- dt[CodigoPrestacion %in% names(codigos_salud_mental)]
+  
+  if(nrow(dt_filtered) == 0) {
+    return(NULL)
+  }
+  
+  # Columnas a procesar (COL01 a COL04)
+  columnas_procesar <- c("Col01", "Col02", "Col03", "Col04")
+  
+  # Verificar existencia de columnas
+  columnas_existentes <- columnas_procesar[columnas_procesar %in% names(dt_filtered)]
+  
+  # Convertir a numérico y limpiar
+  dt_filtered[, (columnas_existentes) := lapply(.SD, function(x) {
+    x <- gsub(",", ".", as.character(x))
+    x <- gsub("\\.", "", x)
+    as.numeric(x)
+  }), .SDcols = columnas_existentes]
+  
+  # Sumar por código de prestación a nivel regional
+  dt_sum <- dt_filtered[, lapply(.SD, sum, na.rm = TRUE),
+                        by = .(CodigoPrestacion),
+                        .SDcols = columnas_existentes]
+  
+  # Agregar descripciones
+  dt_sum[, `:=`(
+    Año = año,
+    Concepto = codigos_salud_mental[CodigoPrestacion],
+    Total_Normal = Col01 + Col03,
+    Total_Alterado = Col02 + Col04,
+    Total_General = Col01 + Col02 + Col03 + Col04,
+    Porcentaje_Alterado = round(100 * (Col02 + Col04) / (Col01 + Col02 + Col03 + Col04), 2)
+  )]
+  
+  return(dt_sum)
+}
+
+# Procesar todos los años
+resultados_anuales <- list()
+for(año in names(lista_datos_rm)) {
+  result <- procesar_datos_anual(lista_datos_rm[[año]], año)
+  if(!is.null(result)) {
+    resultados_anuales[[año]] <- result
+  }
+}
+
+# Combinar todos los años
+datos_anuales_combinados <- rbindlist(resultados_anuales, use.names = TRUE, fill = TRUE)
+
+# Verificar si hay datos
+if(nrow(datos_anuales_combinados) > 0) {
+  datos_anuales_combinados <- datos_anuales_combinados %>%
+    arrange(Año, CodigoPrestacion) %>%
+    select(Año, CodigoPrestacion, Concepto, 
+           Col01, Col02, Col03, Col04,
+           Total_Normal, Total_Alterado, Total_General, 
+           Porcentaje_Alterado)
+}
+```
+
+# Procesamiento por Comuna
+
+```{r procesar_comunas}
+# Lista de comunas de la Región Metropolitana
+comunas_rm <- data.table(
+  IdComuna = c("13101", "13102", "13103", "13104", "13105", "13106", "13107", "13108", 
+               "13109", "13110", "13111", "13112", "13113", "13114", "13115", "13116",
+               "13117", "13118", "13119", "13120", "13121", "13122", "13123", "13124",
+               "13125", "13126", "13127", "13128", "13129", "13130", "13131", "13132",
+               "13201", "13202", "13203", "13301", "13302", "13303", "13401", "13402",
+               "13403", "13404", "13501", "13502", "13503", "13504", "13505", "13601",
+               "13602", "13603", "13604", "13605"),
+  Comuna = c("Santiago", "Cerrillos", "Cerro Navia", "Conchalí", "El Bosque", 
+             "Estación Central", "Huechuraba", "Independencia", "La Cisterna",
+             "La Florida", "La Granja", "La Pintana", "La Reina", "Las Condes",
+             "Lo Barnechea", "Lo Espejo", "Lo Prado", "Macul", "Maipú", "Ñuñoa",
+             "Pedro Aguirre Cerda", "Peñalolén", "Providencia", "Pudahuel",
+             "Quilicura", "Quinta Normal", "Recoleta", "Renca", "San Joaquín",
+             "San Miguel", "San Ramón", "Vitacura", "Puente Alto", "Pirque",
+             "San José de Maipo", "Colina", "Lampa", "Tiltil", "San Bernardo",
+             "Buin", "Calera de Tango", "Paine", "Melipilla", "Alhué", "Curacaví",
+             "María Pinto", "San Pedro", "Talagante", "El Monte", "Isla de Maipo",
+             "Padre Hurtado", "Peñaflor")
+)
+
+# Función para procesar datos por comuna
+procesar_datos_comuna <- function(dt, año) {
+  
+  # Filtrar por códigos de salud mental
+  dt_filtered <- dt[CodigoPrestacion %in% names(codigos_salud_mental)]
+  
+  if(nrow(dt_filtered) == 0) {
+    return(NULL)
+  }
+  
+  # Columnas a procesar
+  columnas_procesar <- c("Col01", "Col02", "Col03", "Col04")
+  columnas_existentes <- columnas_procesar[columnas_procesar %in% names(dt_filtered)]
+  
+  # Convertir a numérico
+  dt_filtered[, (columnas_existentes) := lapply(.SD, function(x) {
+    x <- gsub(",", ".", as.character(x))
+    x <- gsub("\\.", "", x)
+    as.numeric(x)
+  }), .SDcols = columnas_existentes]
+  
+  # Sumar por comuna y código
+  dt_sum <- dt_filtered[, lapply(.SD, sum, na.rm = TRUE),
+                        by = .(IdComuna, CodigoPrestacion),
+                        .SDcols = columnas_existentes]
+  
+  # Agregar año y cálculos
+  dt_sum[, `:=`(
+    Año = año,
+    Total_Normal = Col01 + Col03,
+    Total_Alterado = Col02 + Col04,
+    Total_General = Col01 + Col02 + Col03 + Col04,
+    Porcentaje_Alterado = round(100 * (Col02 + Col04) / 
+                                ifelse((Col01 + Col02 + Col03 + Col04) > 0,
+                                      Col01 + Col02 + Col03 + Col04, NA), 2)
+  )]
+  
+  return(dt_sum)
+}
+
+# Procesar todos los años por comuna
+resultados_comunales <- list()
+for(año in names(lista_datos_rm)) {
+  result <- procesar_datos_comuna(lista_datos_rm[[año]], año)
+  if(!is.null(result)) {
+    resultados_comunales[[año]] <- result
+  }
+}
+
+# Combinar datos comunales
+datos_comunales_combinados <- rbindlist(resultados_comunales, use.names = TRUE, fill = TRUE)
+
+# Agregar nombres de comunas
+if(nrow(datos_comunales_combinados) > 0) {
+  datos_comunales_combinados <- datos_comunales_combinados %>%
+    left_join(comunas_rm, by = "IdComuna") %>%
+    mutate(
+      Concepto = codigos_salud_mental[CodigoPrestacion],
+      IdComuna = as.character(IdComuna)
+    ) %>%
+    arrange(Año, Comuna, CodigoPrestacion)
+}
+```
+
+# Visualización de Resultados
+
+## Tabla Resumen Regional
+
+```{r tabla_regional}
+# Preparar tabla resumen regional
+if(nrow(datos_anuales_combinados) > 0) {
+  tabla_regional <- datos_anuales_combinados %>%
+    select(Año, Concepto, 
+           `Normal (10+ años)` = Col01,
+           `Alterado (10+ años)` = Col02,
+           `Normal (13+ años)` = Col03,
+           `Alterado (13+ años)` = Col04,
+           `Total Normal` = Total_Normal,
+           `Total Alterado` = Total_Alterado,
+           `Total General` = Total_General,
+           `% Alterado` = Porcentaje_Alterado)
+  
+  # Crear tabla interactiva
+  DT::datatable(
+    tabla_regional,
+    caption = "Evaluaciones Psicológicas de Gestantes - Región Metropolitana",
+    extensions = c("Buttons", "FixedColumns"),
+    options = list(
+      dom = 'Bfrtip',
+      buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+      scrollX = TRUE,
+      pageLength = 25,
+      columnDefs = list(
+        list(className = 'dt-center', targets = '_all')
+      ),
+      fixedColumns = list(leftColumns = 2)
+    )
+  ) %>%
+    formatRound(columns = c("% Alterado"), digits = 2) %>%
+    formatStyle(
+      columns = "% Alterado",
+      backgroundColor = styleInterval(
+        cuts = c(10, 20, 30),
+        values = c("#d4edda", "#fff3cd", "#f8d7da", "#f5c2c7")
+      )
+    )
+}
+```
+
+## Evolución Temporal
+
+```{r grafico_temporal, fig.height=8}
+# Gráfico de evolución temporal
+if(nrow(datos_anuales_combinados) > 0) {
+  
+  # Preparar datos para el gráfico
+  datos_temporal <- datos_anuales_combinados %>%
+    select(Año, Concepto, Total_Normal, Total_Alterado) %>%
+    pivot_longer(cols = c(Total_Normal, Total_Alterado),
+                names_to = "Resultado",
+                values_to = "Casos") %>%
+    mutate(
+      Resultado = gsub("Total_", "", Resultado),
+      Año = as.numeric(Año)
+    )
+  
+  # Crear gráfico de líneas
+  p1 <- ggplot(datos_temporal, 
+               aes(x = Año, y = Casos, color = Concepto, linetype = Resultado)) +
+    geom_line(size = 1.2) +
+    geom_point(size = 3) +
+    scale_y_continuous(labels = scales::comma) +
+    scale_x_continuous(breaks = unique(datos_temporal$Año)) +
+    labs(
+      title = "Evolución Temporal de Evaluaciones Psicológicas en Gestantes",
+      subtitle = "Región Metropolitana - Resultados Normales vs Alterados",
+      x = "Año",
+      y = "Número de Casos",
+      color = "Tipo de Evaluación",
+      linetype = "Resultado"
+    ) +
+    theme_minimal() +
+    theme(
+      plot.title = element_text(face = "bold", size = 14),
+      legend.position = "bottom",
+      legend.box = "vertical",
+      axis.text.x = element_text(angle = 45, hjust = 1)
+    ) +
+    facet_wrap(~ Concepto, scales = "free_y", ncol = 2)
+  
+  print(p1)
+  
+  # Guardar gráfico
+  ggsave("evolucion_temporal_salud_mental_gestantes.png", 
+         plot = p1, 
+         width = 14, 
+         height = 8, 
+         dpi = 300)
+}
+```
+
+## Porcentaje de Casos Alterados por Tipo
+
+```{r grafico_porcentajes, fig.height=6}
+if(nrow(datos_anuales_combinados) > 0) {
+  
+  # Gráfico de barras con porcentajes
+  p2 <- ggplot(datos_anuales_combinados, 
+               aes(x = Año, y = Porcentaje_Alterado, fill = Concepto)) +
+    geom_bar(stat = "identity", position = position_dodge(width = 0.8)) +
+    geom_text(aes(label = paste0(round(Porcentaje_Alterado, 1), "%")),
+              position = position_dodge(width = 0.8),
+              vjust = -0.5,
+              size = 3) +
+    scale_fill_viridis_d(option = "plasma") +
+    labs(
+      title = "Porcentaje de Evaluaciones con Resultado Alterado",
+      subtitle = "Por tipo de evaluación y año",
+      x = "Año",
+      y = "Porcentaje (%)",
+      fill = "Tipo de Evaluación"
+    ) +
+    theme_minimal() +
+    theme(
+      plot.title = element_text(face = "bold", size = 14),
+      legend.position = "bottom",
+      legend.text = element_text(size = 8),
+      axis.text.x = element_text(angle = 45, hjust = 1)
+    ) +
+    coord_cartesian(ylim = c(0, max(datos_anuales_combinados$Porcentaje_Alterado, na.rm = TRUE) * 1.1))
+  
+  print(p2)
+  
+  # Guardar gráfico
+  ggsave("porcentaje_alterados_salud_mental_gestantes.png",
+         plot = p2,
+         width = 12,
+         height = 6,
+         dpi = 300)
+}
+```
+
+## Análisis Comunal
+
+```{r tabla_comunal}
+# Tabla resumen por comuna
+if(nrow(datos_comunales_combinados) > 0) {
+  
+  # Crear tabla pivot por comuna y concepto
+  tabla_comunal_pivot <- datos_comunales_combinados %>%
+    filter(!is.na(Comuna)) %>%
+    group_by(Comuna, Concepto) %>%
+    summarise(
+      Total_Evaluaciones = sum(Total_General, na.rm = TRUE),
+      Total_Alterados = sum(Total_Alterado, na.rm = TRUE),
+      Porcentaje_Alterado_Promedio = round(mean(Porcentaje_Alterado, na.rm = TRUE), 2),
+      .groups = 'drop'
+    ) %>%
+    arrange(desc(Porcentaje_Alterado_Promedio))
+  
+  # Tabla interactiva comunal
+  DT::datatable(
+    tabla_comunal_pivot,
+    caption = "Resumen de Evaluaciones Psicológicas por Comuna",
+    extensions = c("Buttons", "FixedColumns"),
+    options = list(
+      dom = 'Bfrtip',
+      buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+      scrollX = TRUE,
+      pageLength = 52,
+      columnDefs = list(
+        list(className = 'dt-center', targets = '_all')
+      ),
+      fixedColumns = list(leftColumns = 1)
+    )
+  ) %>%
+    formatRound(columns = "Porcentaje_Alterado_Promedio", digits = 2) %>%
+    formatStyle(
+      columns = "Porcentaje_Alterado_Promedio",
+      background = styleColorBar(
+        range(tabla_comunal_pivot$Porcentaje_Alterado_Promedio, na.rm = TRUE),
+        'lightblue'
+      ),
+      backgroundSize = '100% 90%',
+      backgroundRepeat = 'no-repeat',
+      backgroundPosition = 'center'
+    )
+}
+```
+
+## Mapa de Calor Comunal
+
+```{r heatmap_comunal, fig.height=12, fig.width=10}
+if(nrow(datos_comunales_combinados) > 0) {
+  
+  # Preparar datos para heatmap
+  datos_heatmap <- datos_comunales_combinados %>%
+    filter(!is.na(Comuna) & !is.na(Porcentaje_Alterado)) %>%
+    group_by(Comuna, Concepto) %>%
+    summarise(
+      Promedio_Alterado = mean(Porcentaje_Alterado, na.rm = TRUE),
+      .groups = 'drop'
+    ) %>%
+    pivot_wider(names_from = Concepto, 
+                values_from = Promedio_Alterado,
+                values_fill = 0)
+  
+  # Matriz para el heatmap
+  matriz_heatmap <- as.matrix(datos_heatmap[,-1])
+  rownames(matriz_heatmap) <- datos_heatmap$Comuna
+  
+  # Crear heatmap con ggplot2
+  datos_heatmap_long <- datos_heatmap %>%
+    pivot_longer(cols = -Comuna,
+                names_to = "Tipo_Evaluacion",
+                values_to = "Porcentaje")
+  
+  p3 <- ggplot(datos_heatmap_long, 
+               aes(x = Tipo_Evaluacion, y = Comuna, fill = Porcentaje)) +
+    geom_tile() +
+    geom_text(aes(label = round(Porcentaje, 1)), 
+              color = "white", size = 2.5) +
+    scale_fill_gradient2(low = "green", mid = "yellow", high = "red",
+                        midpoint = median(datos_heatmap_long$Porcentaje, na.rm = TRUE),
+                        name = "% Alterado") +
+    labs(
+      title = "Mapa de Calor: Porcentaje de Evaluaciones Alteradas por Comuna",
+      x = "Tipo de Evaluación",
+      y = "Comuna"
+    ) +
+    theme_minimal() +
+    theme(
+      plot.title = element_text(face = "bold", size = 14),
+      axis.text.x = element_text(angle = 45, hjust = 1, size = 8),
+      axis.text.y = element_text(size = 7),
+      legend.position = "right"
+    )
+  
+  print(p3)
+  
+  # Guardar heatmap
+  ggsave("heatmap_comunal_salud_mental.png",
+         plot = p3,
+         width = 10,
+         height = 12,
+         dpi = 300)
+}
+```
+
+## Top 10 Comunas con Mayor Porcentaje de Alteración
+
+```{r top_comunas, fig.height=6}
+if(nrow(datos_comunales_combinados) > 0) {
+  
+  # Calcular promedio general por comuna
+  top_comunas <- datos_comunales_combinados %>%
+    filter(!is.na(Comuna) & !is.na(Porcentaje_Alterado)) %>%
+    group_by(Comuna) %>%
+    summarise(
+      Promedio_Alterado = mean(Porcentaje_Alterado, na.rm = TRUE),
+      Total_Evaluaciones = sum(Total_General, na.rm = TRUE),
+      .groups = 'drop'
+    ) %>%
+    arrange(desc(Promedio_Alterado)) %>%
+    head(10)
+  
+  # Gráfico de barras horizontales
+  p4 <- ggplot(top_comunas, 
+               aes(x = reorder(Comuna, Promedio_Alterado), y = Promedio_Alterado)) +
+    geom_bar(stat = "identity", fill = "coral") +
+    geom_text(aes(label = paste0(round(Promedio_Alterado, 1), "%")),
+              hjust = -0.2, size = 3.5) +
+    coord_flip() +
+    labs(
+      title = "Top 10 Comunas con Mayor Porcentaje de Evaluaciones Alteradas",
+      subtitle = "Promedio de todos los tipos de evaluación",
+      x = "Comuna",
+      y = "Porcentaje Promedio de Alteración (%)"
+    ) +
+    theme_minimal() +
+    theme(
+      plot.title = element_text(face = "bold", size = 14),
+      axis.text = element_text(size = 10)
+    ) +
+    expand_limits(y = max(top_comunas$Promedio_Alterado) * 1.1)
+  
+  print(p4)
+  
+  # Guardar gráfico
+  ggsave("top10_comunas_alteracion.png",
+         plot = p4,
+         width = 10,
+         height = 6,
+         dpi = 300)
+  
+  # Mostrar tabla
+  DT::datatable(
+    top_comunas,
+    caption = "Top 10 Comunas con Mayor Porcentaje de Alteración",
+    options = list(
+      pageLength = 10,
+      dom = 't'
+    )
+  ) %>%
+    formatRound(columns = "Promedio_Alterado", digits = 2) %>%
+    formatStyle(
+      columns = "Promedio_Alterado",
+      background = styleColorBar(top_comunas$Promedio_Alterado, 'lightcoral'),
+      backgroundSize = '100% 90%',
+      backgroundRepeat = 'no-repeat',
+      backgroundPosition = 'center'
+    )
+}
+```
+
+# Análisis por Grupos Etarios
+
+```{r analisis_etario}
+if(nrow(datos_anuales_combinados) > 0) {
+  
+  # Análisis comparativo entre grupos etarios
+  datos_etarios <- datos_anuales_combinados %>%
+    mutate(
+      `Alterado 10+ años (%)` = round(100 * Col02 / (Col01 + Col02), 2),
+      `Alterado 13+ años (%)` = round(100 * Col04 / (Col03 + Col04), 2)
+    ) %>%
+    select(Año, Concepto, 
+           `Total 10+ años` = Col01, `Alterado 10+ años` = Col02, `Alterado 10+ años (%)`,
+           `Total 13+ años` = Col03, `Alterado 13+ años` = Col04, `Alterado 13+ años (%)`)
+  
+  # Tabla comparativa
+  DT::datatable(
+    datos_etarios,
+    caption = "Comparación de Resultados por Grupos Etarios",
+    extensions = "Buttons",
+    options = list(
+      dom = 'Bfrtip',
+      buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+      scrollX = TRUE,
+      pageLength = 25
+    )
+  ) %>%
+    formatRound(columns = c("Alterado 10+ años (%)", "Alterado 13+ años (%)"), digits = 2) %>%
+    formatStyle(
+      columns = c("Alterado 10+ años (%)", "Alterado 13+ años (%)"),
+      color = styleInterval(c(15, 25), c("green", "orange", "red"))
+    )
+}
+```
+
+# Exportación de Resultados
+
+```{r exportar_datos}
+# Crear directorio de salida si no existe
+dir.create("resultados_salud_mental", showWarnings = FALSE)
+
+# Exportar datos regionales
+if(exists("datos_anuales_combinados") && nrow(datos_anuales_combinados) > 0) {
+  write.csv(datos_anuales_combinados, 
+            "resultados_salud_mental/datos_regionales_anuales.csv",
+            row.names = FALSE)
+  
+  writexl::write_xlsx(
+    list(
+      "Datos_Regionales" = datos_anuales_combinados,
+      "Datos_Comunales" = datos_comunales_combinados
+    ),
+    "resultados_salud_mental/analisis_salud_mental_gestantes.xlsx"
+  )
+  
+  cat("✓ Datos exportados exitosamente a la carpeta 'resultados_salud_mental'\n")
+}
+```
+
+# Resumen Ejecutivo
+
+```{r resumen_ejecutivo}
+if(nrow(datos_anuales_combinados) > 0) {
+  
+  # Calcular estadísticas clave
+  total_evaluaciones <- sum(datos_anuales_combinados$Total_General, na.rm = TRUE)
+  total_alterados <- sum(datos_anuales_combinados$Total_Alterado, na.rm = TRUE)
+  porcentaje_general <- round(100 * total_alterados / total_evaluaciones, 2)
+  
+  # Identificar tendencias
+  ultimo_año <- max(datos_anuales_combinados$Año)
+  primer_año <- min(datos_anuales_combinados$Año)
+  
+  datos_ultimo <- datos_anuales_combinados %>% 
+    filter(Año == ultimo_año) %>%
+    summarise(Porcentaje = mean(Porcentaje_Alterado, na.rm = TRUE))
+  
+  datos_primero <- datos_anuales_combinados %>% 
+    filter(Año == primer_año) %>%
+    summarise(Porcentaje = mean(Porcentaje_Alterado, na.rm = TRUE))
+  
+  cambio_temporal <- round(datos_ultimo$Porcentaje - datos_primero$Porcentaje, 2)
+  
+  # Crear resumen
+  resumen <- data.frame(
+    Indicador = c(
+      "Total de Evaluaciones Realizadas",
+      "Total de Evaluaciones con Resultado Alterado",
+      "Porcentaje General de Alteración",
+      "Período Analizado",
+      paste0("Cambio ", primer_año, "-", ultimo_año)
+    ),
+    Valor = c(
+      format(total_evaluaciones, big.mark = ".", decimal.mark = ","),
+      format(total_alterados, big.mark = ".", decimal.mark = ","),
+      paste0(porcentaje_general, "%"),
+      paste(primer_año, "-", ultimo_año),
+      paste0(ifelse(cambio_temporal > 0, "+", ""), cambio_temporal, " puntos porcentuales")
+    )
+  )
+  
+  kable(resumen, 
+        caption = "Resumen Ejecutivo - Evaluación Psicológica de Gestantes",
+        col.names = c("Indicador", "Valor")) %>%
+    kable_styling(bootstrap_options = c("striped", "hover", "condensed"),
+                  full_width = FALSE) %>%
+    row_spec(0, bold = TRUE, background = "#2c3e50", color = "white")
+}
+```
+
+# Notas Metodológicas
+
+- **Fuente de Datos**: Registro Estadístico Mensual (REM) Serie A, DEIS-MINSAL
+- **Cobertura Geográfica**: 52 comunas de la Región Metropolitana de Santiago
+- **Período**: Análisis de todos los años disponibles en los archivos REM
+- **Códigos REM Analizados**:
+  - 03500160: Evaluación a Gestantes (Primera evaluación)
+  - 03500170: Reevaluación a Gestantes 
+  - 03500200: Evaluación post parto a los 2 meses
+  - 03500210: Evaluación post parto a los 6 meses
+- **Grupos Etarios**: 
+  - 10 años o más (COL01 normal, COL02 alterado)
+  - 13 años o más (COL03 normal, COL04 alterado)
+
+---
+*Documento generado automáticamente el `r format(Sys.Date(), '%d de %B del %Y')`*
